@@ -65,9 +65,9 @@
       "no_bid_dollars": "0.4300",
       "no_ask_dollars": "0.4900",
       "yes_bid_size_fp": "32.00",
-      "yes_ask_size_fp": "20.90",
+      "yes_ask_size_fp": "12.39",
       "last_price_dollars": "0.5700",
-      "volume_fp": "644.49",
+      "volume_fp": "653.00",
       "close_time": "2027-04-26T21:30:00Z",
       "rules_primary": "If Colossus is said by any SpaceX representative (including the operator of the call) during the next SpaceX live earnings call or official broadcast (including the Q+A), then the market resolves to Yes."
     },
