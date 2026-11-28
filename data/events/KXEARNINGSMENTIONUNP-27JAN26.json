@@ -64,10 +64,10 @@
       "yes_ask_dollars": "0.4900",
       "no_bid_dollars": "0.5100",
       "no_ask_dollars": "0.5700",
-      "yes_bid_size_fp": "180.66",
-      "yes_ask_size_fp": "11.19",
+      "yes_bid_size_fp": "174.99",
+      "yes_ask_size_fp": "11.66",
       "last_price_dollars": "0.4300",
-      "volume_fp": "362.34",
+      "volume_fp": "498.01",
       "close_time": "2027-04-26T13:45:00Z",
       "rules_primary": "If Derailment is said by any Union Pacific representative (including the operator of the call) during the next Union Pacific live earnings call or official broadcast (including the Q+A), then the market resolves to Yes."
     },
