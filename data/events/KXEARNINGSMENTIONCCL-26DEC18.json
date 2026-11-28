@@ -115,10 +115,10 @@
       "yes_ask_dollars": "0.5600",
       "no_bid_dollars": "0.4400",
       "no_ask_dollars": "0.5100",
-      "yes_bid_size_fp": "2.00",
+      "yes_bid_size_fp": "3.00",
       "yes_ask_size_fp": "1.00",
-      "last_price_dollars": "0.5200",
-      "volume_fp": "575.94",
+      "last_price_dollars": "0.4900",
+      "volume_fp": "576.88",
       "close_time": "2027-04-01T15:00:00Z",
       "rules_primary": "If Iran / Middle East is said by any Carnival Corporation representative (including the operator of the call) during the next Carnival Corporation live earnings call or official broadcast (including the Q+A), then the market resolves to Yes."
     },
