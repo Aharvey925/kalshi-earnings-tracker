@@ -405,9 +405,9 @@
       "no_bid_dollars": "0.8900",
       "no_ask_dollars": "0.9600",
       "yes_bid_size_fp": "100.00",
-      "yes_ask_size_fp": "113.39",
+      "yes_ask_size_fp": "104.84",
       "last_price_dollars": "0.1100",
-      "volume_fp": "7.61",
+      "volume_fp": "16.16",
       "close_time": "2027-05-25T22:00:00Z",
       "rules_primary": "If Tariff is said by any NVIDIA Corporation representative (including the operator of the call) during the next NVIDIA Corporation live earnings call or official broadcast (including the Q+A), then the market resolves to Yes."
     },
