@@ -65,9 +65,9 @@
       "no_bid_dollars": "0.5200",
       "no_ask_dollars": "0.6100",
       "yes_bid_size_fp": "100.00",
-      "yes_ask_size_fp": "16.95",
+      "yes_ask_size_fp": "14.94",
       "last_price_dollars": "0.4800",
-      "volume_fp": "185.49",
+      "volume_fp": "187.50",
       "close_time": "2027-04-19T21:45:00Z",
       "rules_primary": "If Gaming is said by any Netflix, Inc. representative (including the operator of the call) during the next Netflix, Inc. live earnings call or official broadcast (including the Q+A), then the market resolves to Yes."
     },
