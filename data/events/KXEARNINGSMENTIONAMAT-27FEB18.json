@@ -115,10 +115,10 @@
       "yes_ask_dollars": "0.7100",
       "no_bid_dollars": "0.2900",
       "no_ask_dollars": "0.3600",
-      "yes_bid_size_fp": "3.00",
+      "yes_bid_size_fp": "1.61",
       "yes_ask_size_fp": "100.00",
-      "last_price_dollars": "0.7000",
-      "volume_fp": "440.52",
+      "last_price_dollars": "0.6400",
+      "volume_fp": "441.91",
       "close_time": "2027-05-19T15:00:00Z",
       "rules_primary": "If EPIC Center is said by any Applied Materials, Inc. representative (including the operator of the call) during the next Applied Materials, Inc. live earnings call or official broadcast (including the Q+A), then the market resolves to Yes."
     },
