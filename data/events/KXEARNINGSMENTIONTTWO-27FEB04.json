@@ -47,10 +47,10 @@
       "yes_ask_dollars": "0.8800",
       "no_bid_dollars": "0.1200",
       "no_ask_dollars": "0.2000",
-      "yes_bid_size_fp": "98.97",
+      "yes_bid_size_fp": "97.97",
       "yes_ask_size_fp": "14.00",
       "last_price_dollars": "0.8000",
-      "volume_fp": "564.93",
+      "volume_fp": "565.93",
       "close_time": "2027-05-05T15:00:00Z",
       "rules_primary": "If GTA+ / GTA plus is said by any Take-Two Interactive Software, Inc. representative (including the operator of the call) during the next Take-Two Interactive Software, Inc. live earnings call or official broadcast (including the Q+A), then the market resolves to Yes."
     },
