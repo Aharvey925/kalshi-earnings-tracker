@@ -31,9 +31,9 @@
       "no_bid_dollars": "0.3600",
       "no_ask_dollars": "0.4300",
       "yes_bid_size_fp": "10.00",
-      "yes_ask_size_fp": "1.00",
-      "last_price_dollars": "0.6500",
-      "volume_fp": "216.88",
+      "yes_ask_size_fp": "0.03",
+      "last_price_dollars": "0.6400",
+      "volume_fp": "217.85",
       "close_time": "2027-04-13T15:00:00Z",
       "rules_primary": "If Delivery is said by any Albertsons representative (including the operator of the call) during the next Albertsons live earnings call or official broadcast (including the Q+A), then the market resolves to Yes."
     },
