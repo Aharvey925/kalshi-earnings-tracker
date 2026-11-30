@@ -149,10 +149,10 @@
       "yes_ask_dollars": "0.5900",
       "no_bid_dollars": "0.4100",
       "no_ask_dollars": "0.4900",
-      "yes_bid_size_fp": "98.38",
+      "yes_bid_size_fp": "97.38",
       "yes_ask_size_fp": "19.77",
-      "last_price_dollars": "0.5900",
-      "volume_fp": "318.58",
+      "last_price_dollars": "0.5100",
+      "volume_fp": "319.58",
       "close_time": "2027-04-27T22:00:00Z",
       "rules_primary": "If Microsoft is said by any IBM representative (including the operator of the call) during the next IBM live earnings call or official broadcast (including the Q+A), then the market resolves to Yes."
     },
