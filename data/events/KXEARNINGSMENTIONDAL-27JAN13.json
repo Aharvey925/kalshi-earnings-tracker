@@ -150,9 +150,9 @@
       "no_bid_dollars": "0.2900",
       "no_ask_dollars": "0.3900",
       "yes_bid_size_fp": "100.00",
-      "yes_ask_size_fp": "98.62",
+      "yes_ask_size_fp": "98.54",
       "last_price_dollars": "0.7100",
-      "volume_fp": "718.06",
+      "volume_fp": "718.14",
       "close_time": "2027-04-13T15:00:00Z",
       "rules_primary": "If Oil / Gas / Gasoline is said by any Delta Air Lines, Inc. representative (including the operator of the call) during the next Delta Air Lines, Inc. live earnings call or official broadcast (including the Q+A), then the market resolves to Yes."
     },
@@ -184,9 +184,9 @@
       "no_bid_dollars": "0.4200",
       "no_ask_dollars": "0.5100",
       "yes_bid_size_fp": "100.00",
-      "yes_ask_size_fp": "7.59",
+      "yes_ask_size_fp": "8.56",
       "last_price_dollars": "0.5800",
-      "volume_fp": "255.74",
+      "volume_fp": "255.77",
       "close_time": "2027-04-13T15:00:00Z",
       "rules_primary": "If Shutdown / Shut Down is said by any Delta Air Lines, Inc. representative (including the operator of the call) during the next Delta Air Lines, Inc. live earnings call or official broadcast (including the Q+A), then the market resolves to Yes."
     },

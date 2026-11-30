@@ -200,10 +200,10 @@
       "yes_ask_dollars": "0.9300",
       "no_bid_dollars": "0.0700",
       "no_ask_dollars": "0.1300",
-      "yes_bid_size_fp": "42.00",
+      "yes_bid_size_fp": "34.75",
       "yes_ask_size_fp": "100.00",
-      "last_price_dollars": "0.9300",
-      "volume_fp": "92.29",
+      "last_price_dollars": "0.8700",
+      "volume_fp": "99.54",
       "close_time": "2027-03-31T15:00:00Z",
       "rules_primary": "If Supply Chain is said by any NIKE, Inc. representative (including the operator of the call) during the next NIKE, Inc. live earnings call or official broadcast (including the Q+A), then the market resolves to Yes."
     },
