@@ -133,9 +133,9 @@
       "no_bid_dollars": "0.5500",
       "no_ask_dollars": "0.6500",
       "yes_bid_size_fp": "100.00",
-      "yes_ask_size_fp": "100.00",
-      "last_price_dollars": "0.3600",
-      "volume_fp": "13.97",
+      "yes_ask_size_fp": "99.75",
+      "last_price_dollars": "0.4500",
+      "volume_fp": "14.22",
       "close_time": "2027-05-30T15:00:00Z",
       "rules_primary": "If Parmesan is said by any Dominos representative (including the operator of the call) during the next Dominos live earnings call or official broadcast (including the Q+A), then the market resolves to Yes."
     },

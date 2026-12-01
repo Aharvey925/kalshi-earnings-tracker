@@ -65,9 +65,9 @@
       "no_bid_dollars": "0.4300",
       "no_ask_dollars": "0.5300",
       "yes_bid_size_fp": "100.00",
-      "yes_ask_size_fp": "100.00",
-      "last_price_dollars": "0.4800",
-      "volume_fp": "51.98",
+      "yes_ask_size_fp": "98.30",
+      "last_price_dollars": "0.5700",
+      "volume_fp": "53.68",
       "close_time": "2027-03-31T15:00:00Z",
       "rules_primary": "If Buyback / Buy Back is said by any CarMax representative (including the operator of the call) during the next CarMax live earnings call or official broadcast (including the Q+A), then the market resolves to Yes."
     },
