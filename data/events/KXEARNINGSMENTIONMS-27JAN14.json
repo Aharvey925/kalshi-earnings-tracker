@@ -82,9 +82,9 @@
       "no_bid_dollars": "0.4400",
       "no_ask_dollars": "0.5400",
       "yes_bid_size_fp": "100.00",
-      "yes_ask_size_fp": "100.00",
-      "last_price_dollars": "0.4700",
-      "volume_fp": "18.26",
+      "yes_ask_size_fp": "98.27",
+      "last_price_dollars": "0.5600",
+      "volume_fp": "19.99",
       "close_time": "2027-04-14T14:30:00Z",
       "rules_primary": "If Middle East / Iran is said by any Morgan Stanley representative (including the operator of the call) during the next Morgan Stanley live earnings call or official broadcast (including the Q+A), then the market resolves to Yes."
     },
