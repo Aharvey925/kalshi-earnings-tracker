@@ -13,10 +13,10 @@
       "yes_ask_dollars": "0.4400",
       "no_bid_dollars": "0.5600",
       "no_ask_dollars": "0.6600",
-      "yes_bid_size_fp": "100.00",
+      "yes_bid_size_fp": "90.41",
       "yes_ask_size_fp": "100.00",
-      "last_price_dollars": "0.4100",
-      "volume_fp": "84.36",
+      "last_price_dollars": "0.3400",
+      "volume_fp": "93.95",
       "close_time": "2027-04-26T15:00:00Z",
       "rules_primary": "If AI / Artificial Intelligence is said by any Johnson & Johnson representative (including the operator of the call) during the next Johnson & Johnson live earnings call or official broadcast (including the Q+A), then the market resolves to Yes."
     },
