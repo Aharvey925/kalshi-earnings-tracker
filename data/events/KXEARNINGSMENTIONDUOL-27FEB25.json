@@ -219,8 +219,8 @@
       "no_ask_dollars": "0.3600",
       "yes_bid_size_fp": "100.00",
       "yes_ask_size_fp": "100.00",
-      "last_price_dollars": "0.7400",
-      "volume_fp": "6.00",
+      "last_price_dollars": "0.6400",
+      "volume_fp": "30.00",
       "close_time": "2027-05-26T15:00:00Z",
       "rules_primary": "If Tutor is said by any Duolingo, Inc. representative (including the operator of the call) during the next Duolingo, Inc. live earnings call or official broadcast (including the Q+A), then the market resolves to Yes."
     }
