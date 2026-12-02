@@ -167,9 +167,9 @@
       "no_bid_dollars": "0.5100",
       "no_ask_dollars": "0.6000",
       "yes_bid_size_fp": "100.00",
-      "yes_ask_size_fp": "1.00",
-      "last_price_dollars": "0.4900",
-      "volume_fp": "422.34",
+      "yes_ask_size_fp": "26.00",
+      "last_price_dollars": "0.5000",
+      "volume_fp": "432.01",
       "close_time": "2027-04-27T22:30:00Z",
       "rules_primary": "If Miami is said by any Tesla representative (including the operator of the call) during the next Tesla live earnings call or official broadcast (including the Q+A), then the market resolves to Yes."
     },

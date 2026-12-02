@@ -115,10 +115,10 @@
       "yes_ask_dollars": "0.8100",
       "no_bid_dollars": "0.1900",
       "no_ask_dollars": "0.2800",
-      "yes_bid_size_fp": "28.00",
+      "yes_bid_size_fp": "18.04",
       "yes_ask_size_fp": "39.08",
-      "last_price_dollars": "0.8100",
-      "volume_fp": "1322.31",
+      "last_price_dollars": "0.7200",
+      "volume_fp": "1332.27",
       "close_time": "2027-04-26T21:30:00Z",
       "rules_primary": "If Data Center is said by any SpaceX representative (including the operator of the call) during the next SpaceX live earnings call or official broadcast (including the Q+A), then the market resolves to Yes."
     },
