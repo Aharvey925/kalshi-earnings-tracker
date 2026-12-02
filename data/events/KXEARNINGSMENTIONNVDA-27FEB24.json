@@ -252,9 +252,9 @@
       "no_bid_dollars": "0.0500",
       "no_ask_dollars": "0.0800",
       "yes_bid_size_fp": "42.00",
-      "yes_ask_size_fp": "15.00",
+      "yes_ask_size_fp": "12.95",
       "last_price_dollars": "0.9500",
-      "volume_fp": "2648.39",
+      "volume_fp": "2650.44",
       "close_time": "2027-05-25T22:00:00Z",
       "rules_primary": "If Jensen is said by any NVIDIA Corporation representative (including the operator of the call) during the next NVIDIA Corporation live earnings call or official broadcast (including the Q+A), then the market resolves to Yes."
     },
