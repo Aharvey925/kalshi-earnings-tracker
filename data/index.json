@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-03T14:58:46.499132+00:00",
+  "updated": "2026-12-03T17:03:09.032041+00:00",
   "series_count": 216,
-  "event_count": 130,
-  "market_count": 1845,
+  "event_count": 126,
+  "market_count": 1793,
   "events": [
     {
       "event_ticker": "KXEARNINGSMENTIONAAL-27JAN28",
@@ -263,12 +263,6 @@
       "file": "data/events/KXEARNINGSMENTIONDOCUSIGN-26DEC03.json"
     },
     {
-      "event_ticker": "KXEARNINGSMENTIONDOLLARGENERAL-26DEC03",
-      "company": "What will Dollar General say during their next earnings call?",
-      "market_count": 12,
-      "file": "data/events/KXEARNINGSMENTIONDOLLARGENERAL-26DEC03.json"
-    },
-    {
       "event_ticker": "KXEARNINGSMENTIONDPZ-27MAR01",
       "company": "What will Dominos say during their next earnings call?",
       "market_count": 13,
@@ -399,12 +393,6 @@
       "company": "What will The Coca-Cola Company say during their next earnings call?",
       "market_count": 12,
       "file": "data/events/KXEARNINGSMENTIONKO-27FEB09.json"
-    },
-    {
-      "event_ticker": "KXEARNINGSMENTIONKR-26DEC03",
-      "company": "What will Kroger say during their next earnings call?",
-      "market_count": 11,
-      "file": "data/events/KXEARNINGSMENTIONKR-26DEC03.json"
     },
     {
       "event_ticker": "KXEARNINGSMENTIONLEVI-27JAN27",
@@ -599,12 +587,6 @@
       "file": "data/events/KXEARNINGSMENTIONRTX-27JAN26.json"
     },
     {
-      "event_ticker": "KXEARNINGSMENTIONRY-26DEC03",
-      "company": "What will Royal Bank of Canada say during their next earnings call?",
-      "market_count": 14,
-      "file": "data/events/KXEARNINGSMENTIONRY-26DEC03.json"
-    },
-    {
       "event_ticker": "KXEARNINGSMENTIONSCHW-27JAN20",
       "company": "What will Charles Schwab say during their next earnings call?",
       "market_count": 16,
@@ -723,12 +705,6 @@
       "company": "What will Visa Inc. say during their next earnings call?",
       "market_count": 15,
       "file": "data/events/KXEARNINGSMENTIONV-27JAN28.json"
-    },
-    {
-      "event_ticker": "KXEARNINGSMENTIONVSCO-26DEC03",
-      "company": "What will Victoria's Secret & Co. say during their next earnings call?",
-      "market_count": 15,
-      "file": "data/events/KXEARNINGSMENTIONVSCO-26DEC03.json"
     },
     {
       "event_ticker": "KXEARNINGSMENTIONVZ-27JAN29",
