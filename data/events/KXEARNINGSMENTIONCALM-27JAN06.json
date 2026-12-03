@@ -13,10 +13,10 @@
       "yes_ask_dollars": "0.5600",
       "no_bid_dollars": "0.4400",
       "no_ask_dollars": "0.5300",
-      "yes_bid_size_fp": "100.00",
+      "yes_bid_size_fp": "96.54",
       "yes_ask_size_fp": "10.88",
-      "last_price_dollars": "0.5600",
-      "volume_fp": "738.18",
+      "last_price_dollars": "0.4700",
+      "volume_fp": "741.64",
       "close_time": "2027-04-20T15:00:00Z",
       "rules_primary": "If Avian Influenza / HPAI is said by any Cal-Maine Foods representative (including the operator of the call) during the next Cal-Maine Foods live earnings call or official broadcast (including the Q+A), then the market resolves to Yes."
     },
