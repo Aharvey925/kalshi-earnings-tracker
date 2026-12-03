@@ -200,10 +200,10 @@
       "yes_ask_dollars": "0.9500",
       "no_bid_dollars": "0.0500",
       "no_ask_dollars": "0.1200",
-      "yes_bid_size_fp": "152.92",
+      "yes_bid_size_fp": "151.87",
       "yes_ask_size_fp": "54.40",
       "last_price_dollars": "0.8800",
-      "volume_fp": "128.78",
+      "volume_fp": "129.83",
       "close_time": "2027-04-20T15:30:00Z",
       "rules_primary": "If Starlink is said by any United Airlines Holdings, Inc. representative (including the operator of the call) during the next United Airlines Holdings, Inc. live earnings call or official broadcast (including the Q+A), then the market resolves to Yes."
     },

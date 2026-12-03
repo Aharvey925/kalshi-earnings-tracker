@@ -167,9 +167,9 @@
       "no_bid_dollars": "0.2600",
       "no_ask_dollars": "0.3400",
       "yes_bid_size_fp": "100.00",
-      "yes_ask_size_fp": "99.99",
+      "yes_ask_size_fp": "93.36",
       "last_price_dollars": "0.7400",
-      "volume_fp": "229.53",
+      "volume_fp": "236.16",
       "close_time": "2027-05-11T12:30:00Z",
       "rules_primary": "If T-Mix is said by any T-Mobile representative (including the operator of the call) during the next T-Mobile live earnings call or official broadcast (including the Q+A), then the market resolves to Yes."
     },
