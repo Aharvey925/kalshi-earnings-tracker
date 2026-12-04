@@ -200,10 +200,10 @@
       "yes_ask_dollars": "0.6900",
       "no_bid_dollars": "0.3100",
       "no_ask_dollars": "0.4000",
-      "yes_bid_size_fp": "100.00",
+      "yes_bid_size_fp": "99.77",
       "yes_ask_size_fp": "4.00",
-      "last_price_dollars": "0.6900",
-      "volume_fp": "247.10",
+      "last_price_dollars": "0.6000",
+      "volume_fp": "247.33",
       "close_time": "2027-03-31T15:00:00Z",
       "rules_primary": "If Palantir is said by any Accenture representative (including the operator of the call) during the next Accenture live earnings call or official broadcast (including the Q+A), then the market resolves to Yes."
     },
