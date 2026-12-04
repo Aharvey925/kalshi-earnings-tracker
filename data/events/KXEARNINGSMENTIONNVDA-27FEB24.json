@@ -166,10 +166,10 @@
       "yes_ask_dollars": "0.1800",
       "no_bid_dollars": "0.8200",
       "no_ask_dollars": "0.8300",
-      "yes_bid_size_fp": "6.15",
-      "yes_ask_size_fp": "19.74",
+      "yes_bid_size_fp": "0.20",
+      "yes_ask_size_fp": "13.79",
       "last_price_dollars": "0.1800",
-      "volume_fp": "442.04",
+      "volume_fp": "453.94",
       "close_time": "2027-05-25T22:00:00Z",
       "rules_primary": "If H20 is said by any NVIDIA Corporation representative (including the operator of the call) during the next NVIDIA Corporation live earnings call or official broadcast (including the Q+A), then the market resolves to Yes."
     },
