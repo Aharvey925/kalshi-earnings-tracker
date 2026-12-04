@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-03T23:18:48.392133+00:00",
+  "updated": "2026-12-04T01:40:58.026753+00:00",
   "series_count": 216,
-  "event_count": 126,
-  "market_count": 1793,
+  "event_count": 123,
+  "market_count": 1753,
   "events": [
     {
       "event_ticker": "KXEARNINGSMENTIONAAL-27JAN28",
@@ -255,12 +255,6 @@
       "company": "What will The Walt Disney Company say during their next earnings call?",
       "market_count": 16,
       "file": "data/events/KXEARNINGSMENTIONDIS-27FEB10.json"
-    },
-    {
-      "event_ticker": "KXEARNINGSMENTIONDOCUSIGN-26DEC03",
-      "company": "What will DocuSign say during their next earnings call?",
-      "market_count": 10,
-      "file": "data/events/KXEARNINGSMENTIONDOCUSIGN-26DEC03.json"
     },
     {
       "event_ticker": "KXEARNINGSMENTIONDPZ-27MAR01",
@@ -521,12 +515,6 @@
       "file": "data/events/KXEARNINGSMENTIONORCL-26DEC10.json"
     },
     {
-      "event_ticker": "KXEARNINGSMENTIONPATH-26DEC03",
-      "company": "What will UiPath say during their next earnings call?",
-      "market_count": 12,
-      "file": "data/events/KXEARNINGSMENTIONPATH-26DEC03.json"
-    },
-    {
       "event_ticker": "KXEARNINGSMENTIONPEP-27FEB02",
       "company": "What will PepsiCo, Inc. say during their next earnings call?",
       "market_count": 14,
@@ -681,12 +669,6 @@
       "company": "What will Uber Technologies, Inc. say during their next earnings call?",
       "market_count": 19,
       "file": "data/events/KXEARNINGSMENTIONUBER-27FEB03.json"
-    },
-    {
-      "event_ticker": "KXEARNINGSMENTIONULTA-26DEC03",
-      "company": "What will Ulta Beauty, Inc. say during their next earnings call?",
-      "market_count": 18,
-      "file": "data/events/KXEARNINGSMENTIONULTA-26DEC03.json"
     },
     {
       "event_ticker": "KXEARNINGSMENTIONUNH-27JAN26",
