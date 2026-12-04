@@ -115,10 +115,10 @@
       "yes_ask_dollars": "0.5900",
       "no_bid_dollars": "0.4100",
       "no_ask_dollars": "0.4300",
-      "yes_bid_size_fp": "9.00",
+      "yes_bid_size_fp": "7.94",
       "yes_ask_size_fp": "2.00",
-      "last_price_dollars": "0.6100",
-      "volume_fp": "262.56",
+      "last_price_dollars": "0.5700",
+      "volume_fp": "263.62",
       "close_time": "2027-03-08T13:30:00Z",
       "rules_primary": "If Customize / Customization is said by any Toll Brothers, Inc. representative (including the operator of the call) during the next Toll Brothers, Inc. live earnings call or official broadcast (including the Q+A), then the market resolves to Yes."
     },
