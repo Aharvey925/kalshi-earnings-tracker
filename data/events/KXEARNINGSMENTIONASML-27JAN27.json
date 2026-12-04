@@ -82,9 +82,9 @@
       "no_bid_dollars": "0.8300",
       "no_ask_dollars": "0.9000",
       "yes_bid_size_fp": "34.00",
-      "yes_ask_size_fp": "100.00",
-      "last_price_dollars": "0.1600",
-      "volume_fp": "5.90",
+      "yes_ask_size_fp": "94.79",
+      "last_price_dollars": "0.1700",
+      "volume_fp": "11.11",
       "close_time": "2027-04-27T14:00:00Z",
       "rules_primary": "If Export Control is said by any ASML representative (including the operator of the call) during the next ASML live earnings call or official broadcast (including the Q+A), then the market resolves to Yes."
     },
