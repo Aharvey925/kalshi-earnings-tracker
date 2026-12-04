@@ -31,9 +31,9 @@
       "no_bid_dollars": "0.4000",
       "no_ask_dollars": "0.5000",
       "yes_bid_size_fp": "100.00",
-      "yes_ask_size_fp": "99.97",
+      "yes_ask_size_fp": "99.57",
       "last_price_dollars": "0.6000",
-      "volume_fp": "106.65",
+      "volume_fp": "107.05",
       "close_time": "2027-04-13T15:00:00Z",
       "rules_primary": "If Delta Concierge is said by any Delta Air Lines, Inc. representative (including the operator of the call) during the next Delta Air Lines, Inc. live earnings call or official broadcast (including the Q+A), then the market resolves to Yes."
     },
@@ -133,9 +133,9 @@
       "no_bid_dollars": "0.8000",
       "no_ask_dollars": "0.8900",
       "yes_bid_size_fp": "100.00",
-      "yes_ask_size_fp": "22.86",
+      "yes_ask_size_fp": "18.13",
       "last_price_dollars": "0.2000",
-      "volume_fp": "186.22",
+      "volume_fp": "190.95",
       "close_time": "2027-04-13T15:00:00Z",
       "rules_primary": "If Nonstop / Non-Stop is said by any Delta Air Lines, Inc. representative (including the operator of the call) during the next Delta Air Lines, Inc. live earnings call or official broadcast (including the Q+A), then the market resolves to Yes."
     },
