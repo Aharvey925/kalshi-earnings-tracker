@@ -30,10 +30,10 @@
       "yes_ask_dollars": "0.4500",
       "no_bid_dollars": "0.5500",
       "no_ask_dollars": "0.6500",
-      "yes_bid_size_fp": "4.00",
+      "yes_bid_size_fp": "3.00",
       "yes_ask_size_fp": "2.00",
-      "last_price_dollars": "0.4100",
-      "volume_fp": "3796.59",
+      "last_price_dollars": "0.3800",
+      "volume_fp": "3875.19",
       "close_time": "2027-05-04T15:00:00Z",
       "rules_primary": "If Athletic is said by any New York Times Company representative (including the operator of the call) during the next New York Times Company live earnings call or official broadcast (including the Q+A), then the market resolves to Yes."
     },
