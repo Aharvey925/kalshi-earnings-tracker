@@ -98,10 +98,10 @@
       "yes_ask_dollars": "0.2700",
       "no_bid_dollars": "0.7300",
       "no_ask_dollars": "0.8200",
-      "yes_bid_size_fp": "100.00",
+      "yes_bid_size_fp": "96.60",
       "yes_ask_size_fp": "28.00",
-      "last_price_dollars": "0.2800",
-      "volume_fp": "270.29",
+      "last_price_dollars": "0.1800",
+      "volume_fp": "273.69",
       "close_time": "2027-03-31T15:00:00Z",
       "rules_primary": "If Direct to Consumer / DTC is said by any NIKE, Inc. representative (including the operator of the call) during the next NIKE, Inc. live earnings call or official broadcast (including the Q+A), then the market resolves to Yes."
     },
