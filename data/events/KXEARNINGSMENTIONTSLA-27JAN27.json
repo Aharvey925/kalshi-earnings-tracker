@@ -47,10 +47,10 @@
       "yes_ask_dollars": "0.9300",
       "no_bid_dollars": "0.0700",
       "no_ask_dollars": "0.1300",
-      "yes_bid_size_fp": "99.00",
+      "yes_bid_size_fp": "69.00",
       "yes_ask_size_fp": "2.00",
-      "last_price_dollars": "0.9400",
-      "volume_fp": "400.21",
+      "last_price_dollars": "0.8700",
+      "volume_fp": "431.21",
       "close_time": "2027-04-27T22:30:00Z",
       "rules_primary": "If Cybercab is said by any Tesla representative (including the operator of the call) during the next Tesla live earnings call or official broadcast (including the Q+A), then the market resolves to Yes."
     },
