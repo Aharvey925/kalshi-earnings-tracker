@@ -217,10 +217,10 @@
       "yes_ask_dollars": "0.5000",
       "no_bid_dollars": "0.5000",
       "no_ask_dollars": "0.5700",
-      "yes_bid_size_fp": "28.70",
+      "yes_bid_size_fp": "23.60",
       "yes_ask_size_fp": "100.00",
       "last_price_dollars": "0.4300",
-      "volume_fp": "175.60",
+      "volume_fp": "180.70",
       "close_time": "2027-05-04T14:00:00Z",
       "rules_primary": "If Vyalev (3+ times) is said by any AbbVie representative (including the operator of the call) during the next AbbVie live earnings call or official broadcast (including the Q+A), then the market resolves to Yes."
     },
