@@ -303,9 +303,9 @@
       "no_bid_dollars": "0.4300",
       "no_ask_dollars": "0.5200",
       "yes_bid_size_fp": "100.00",
-      "yes_ask_size_fp": "25.92",
+      "yes_ask_size_fp": "17.41",
       "last_price_dollars": "0.5700",
-      "volume_fp": "266.69",
+      "volume_fp": "275.20",
       "close_time": "2027-04-14T12:30:00Z",
       "rules_primary": "If Tokenized / Tokenization is said by any BlackRock representative (including the operator of the call) during the next BlackRock live earnings call or official broadcast (including the Q+A), then the market resolves to Yes."
     }
