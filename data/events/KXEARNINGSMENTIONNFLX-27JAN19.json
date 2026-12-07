@@ -269,9 +269,9 @@
       "no_bid_dollars": "0.6400",
       "no_ask_dollars": "0.7400",
       "yes_bid_size_fp": "530.00",
-      "yes_ask_size_fp": "100.00",
-      "last_price_dollars": "0.3400",
-      "volume_fp": "178.00",
+      "yes_ask_size_fp": "94.69",
+      "last_price_dollars": "0.3600",
+      "volume_fp": "183.31",
       "close_time": "2027-04-19T21:45:00Z",
       "rules_primary": "If YouTube is said by any Netflix, Inc. representative (including the operator of the call) during the next Netflix, Inc. live earnings call or official broadcast (including the Q+A), then the market resolves to Yes."
     }
