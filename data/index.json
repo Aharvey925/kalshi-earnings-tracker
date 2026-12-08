@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-08T14:44:30.948267+00:00",
+  "updated": "2026-12-08T16:08:29.699211+00:00",
   "series_count": 216,
-  "event_count": 123,
-  "market_count": 1753,
+  "event_count": 156,
+  "market_count": 2249,
   "events": [
     {
       "event_ticker": "KXEARNINGSMENTIONAAL-27JAN28",
@@ -41,6 +41,12 @@
       "file": "data/events/KXEARNINGSMENTIONADBE-26DEC09.json"
     },
     {
+      "event_ticker": "KXEARNINGSMENTIONADI-27FEB17",
+      "company": "What will Analog Devices say during their next earnings call?",
+      "market_count": 15,
+      "file": "data/events/KXEARNINGSMENTIONADI-27FEB17.json"
+    },
+    {
       "event_ticker": "KXEARNINGSMENTIONALK-27JAN22",
       "company": "What will Alaska Air Group, Inc. say during their next earnings call?",
       "market_count": 12,
@@ -69,6 +75,12 @@
       "company": "What will Arista Networks say during their next earnings call?",
       "market_count": 15,
       "file": "data/events/KXEARNINGSMENTIONANET-27FEB11.json"
+    },
+    {
+      "event_ticker": "KXEARNINGSMENTIONANF-27MAR03",
+      "company": "What will Abercrombie & Fitch Company say during their next earnings call?",
+      "market_count": 15,
+      "file": "data/events/KXEARNINGSMENTIONANF-27MAR03.json"
     },
     {
       "event_ticker": "KXEARNINGSMENTIONAPH-27JAN27",
@@ -149,6 +161,12 @@
       "file": "data/events/KXEARNINGSMENTIONBB-26DEC17.json"
     },
     {
+      "event_ticker": "KXEARNINGSMENTIONBJ-27MAR04",
+      "company": "What will BJ's Wholesale Club Holdings, Inc. say during their next earnings call?",
+      "market_count": 12,
+      "file": "data/events/KXEARNINGSMENTIONBJ-27MAR04.json"
+    },
+    {
       "event_ticker": "KXEARNINGSMENTIONBKNG-27FEB17",
       "company": "What will Booking Holdings say during their next earnings call?",
       "market_count": 11,
@@ -159,6 +177,12 @@
       "company": "What will BlackRock say during their next earnings call?",
       "market_count": 18,
       "file": "data/events/KXEARNINGSMENTIONBLK-27JAN14.json"
+    },
+    {
+      "event_ticker": "KXEARNINGSMENTIONBULL-27MAR04",
+      "company": "What will Webull Corporation say during their next earnings call?",
+      "market_count": 20,
+      "file": "data/events/KXEARNINGSMENTIONBULL-27MAR04.json"
     },
     {
       "event_ticker": "KXEARNINGSMENTIONC-27JAN14",
@@ -183,6 +207,12 @@
       "company": "What will Caterpillar say during their next earnings call?",
       "market_count": 11,
       "file": "data/events/KXEARNINGSMENTIONCAT-27JAN28.json"
+    },
+    {
+      "event_ticker": "KXEARNINGSMENTIONCBRL-27MAR03",
+      "company": "What will Cracker Barrel say during their next earnings call?",
+      "market_count": 11,
+      "file": "data/events/KXEARNINGSMENTIONCBRL-27MAR03.json"
     },
     {
       "event_ticker": "KXEARNINGSMENTIONCBRS-27FEB12",
@@ -227,6 +257,18 @@
       "file": "data/events/KXEARNINGSMENTIONCRCL-27FEB24.json"
     },
     {
+      "event_ticker": "KXEARNINGSMENTIONCRM-27FEB24",
+      "company": "What will Salesforce, Inc. say during their next earnings call?",
+      "market_count": 19,
+      "file": "data/events/KXEARNINGSMENTIONCRM-27FEB24.json"
+    },
+    {
+      "event_ticker": "KXEARNINGSMENTIONCRWD-27MAR02",
+      "company": "What will CrowdStrike Holdings, Inc. say during their next earnings call?",
+      "market_count": 19,
+      "file": "data/events/KXEARNINGSMENTIONCRWD-27MAR02.json"
+    },
+    {
       "event_ticker": "KXEARNINGSMENTIONCSCO-27FEB10",
       "company": "What will Cisco say during their next earnings call?",
       "market_count": 12,
@@ -245,6 +287,18 @@
       "file": "data/events/KXEARNINGSMENTIONDAL-27JAN13.json"
     },
     {
+      "event_ticker": "KXEARNINGSMENTIONDE-27FEB18",
+      "company": "What will Deere & Company say during their next earnings call?",
+      "market_count": 16,
+      "file": "data/events/KXEARNINGSMENTIONDE-27FEB18.json"
+    },
+    {
+      "event_ticker": "KXEARNINGSMENTIONDELL-27FEB25",
+      "company": "What will Dell Technologies Inc. say during their next earnings call?",
+      "market_count": 18,
+      "file": "data/events/KXEARNINGSMENTIONDELL-27FEB25.json"
+    },
+    {
       "event_ticker": "KXEARNINGSMENTIONDHR-27JAN27",
       "company": "What will Danaher say during their next earnings call?",
       "market_count": 16,
@@ -255,6 +309,24 @@
       "company": "What will The Walt Disney Company say during their next earnings call?",
       "market_count": 16,
       "file": "data/events/KXEARNINGSMENTIONDIS-27FEB10.json"
+    },
+    {
+      "event_ticker": "KXEARNINGSMENTIONDKS-27MAR09",
+      "company": "What will Dick\u2019s Sporting Goods, Inc. say during their next earnings call?",
+      "market_count": 12,
+      "file": "data/events/KXEARNINGSMENTIONDKS-27MAR09.json"
+    },
+    {
+      "event_ticker": "KXEARNINGSMENTIONDOCUSIGN-27MAR18",
+      "company": "What will DocuSign say during their next earnings call?",
+      "market_count": 12,
+      "file": "data/events/KXEARNINGSMENTIONDOCUSIGN-27MAR18.json"
+    },
+    {
+      "event_ticker": "KXEARNINGSMENTIONDOLLARGENERAL-27MAR11",
+      "company": "What will Dollar General say during their next earnings call?",
+      "market_count": 13,
+      "file": "data/events/KXEARNINGSMENTIONDOLLARGENERAL-27MAR11.json"
     },
     {
       "event_ticker": "KXEARNINGSMENTIONDPZ-27MAR01",
@@ -273,6 +345,18 @@
       "company": "What will eToro Group Ltd. say during their next earnings call?",
       "market_count": 14,
       "file": "data/events/KXEARNINGSMENTIONETOR-27FEB16.json"
+    },
+    {
+      "event_ticker": "KXEARNINGSMENTIONFDX-27FEB02",
+      "company": "What will FedEx Corporation say during their next earnings call?",
+      "market_count": 16,
+      "file": "data/events/KXEARNINGSMENTIONFDX-27FEB02.json"
+    },
+    {
+      "event_ticker": "KXEARNINGSMENTIONFUTU-27MAR11",
+      "company": "What will Futu Holdings Limited say during their next earnings call?",
+      "market_count": 13,
+      "file": "data/events/KXEARNINGSMENTIONFUTU-27MAR11.json"
     },
     {
       "event_ticker": "KXEARNINGSMENTIONGE-27JAN21",
@@ -335,10 +419,28 @@
       "file": "data/events/KXEARNINGSMENTIONHOOD-27FEB09.json"
     },
     {
+      "event_ticker": "KXEARNINGSMENTIONHPE-27MAR04",
+      "company": "What will Hewlett Packard Enterprise say during their next earnings call?",
+      "market_count": 19,
+      "file": "data/events/KXEARNINGSMENTIONHPE-27MAR04.json"
+    },
+    {
       "event_ticker": "KXEARNINGSMENTIONIBM-27JAN27",
       "company": "What will IBM say during their next earnings call?",
       "market_count": 14,
       "file": "data/events/KXEARNINGSMENTIONIBM-27JAN27.json"
+    },
+    {
+      "event_ticker": "KXEARNINGSMENTIONINTC-27JAN21",
+      "company": "What will Intel say during their next earnings call?",
+      "market_count": 16,
+      "file": "data/events/KXEARNINGSMENTIONINTC-27JAN21.json"
+    },
+    {
+      "event_ticker": "KXEARNINGSMENTIONINTU-27FEB25",
+      "company": "What will Intuit Inc. say during their next earnings call?",
+      "market_count": 14,
+      "file": "data/events/KXEARNINGSMENTIONINTU-27FEB25.json"
     },
     {
       "event_ticker": "KXEARNINGSMENTIONISRG-27JAN21",
@@ -389,6 +491,12 @@
       "file": "data/events/KXEARNINGSMENTIONKO-27FEB09.json"
     },
     {
+      "event_ticker": "KXEARNINGSMENTIONKR-27MAR04",
+      "company": "What will Kroger say during their next earnings call?",
+      "market_count": 13,
+      "file": "data/events/KXEARNINGSMENTIONKR-27MAR04.json"
+    },
+    {
       "event_ticker": "KXEARNINGSMENTIONLEVI-27JAN27",
       "company": "What will Levi Strauss & Co. say during their next earnings call?",
       "market_count": 12,
@@ -431,6 +539,18 @@
       "file": "data/events/KXEARNINGSMENTIONLULU-26DEC10.json"
     },
     {
+      "event_ticker": "KXEARNINGSMENTIONM-27MAR17",
+      "company": "What will Macy's say during their next earnings call?",
+      "market_count": 14,
+      "file": "data/events/KXEARNINGSMENTIONM-27MAR17.json"
+    },
+    {
+      "event_ticker": "KXEARNINGSMENTIONMA-27JAN28",
+      "company": "What will Mastercard Incorporated say during their next earnings call?",
+      "market_count": 13,
+      "file": "data/events/KXEARNINGSMENTIONMA-27JAN28.json"
+    },
+    {
       "event_ticker": "KXEARNINGSMENTIONMCD-27FEB10",
       "company": "What will McDonald's Corporation say during their next earnings call?",
       "market_count": 20,
@@ -441,6 +561,12 @@
       "company": "What will Moody's Corporation say during their next earnings call?",
       "market_count": 13,
       "file": "data/events/KXEARNINGSMENTIONMCO-27FEB17.json"
+    },
+    {
+      "event_ticker": "KXEARNINGSMENTIONMDT-27FEB23",
+      "company": "What will Medtronic say during their next earnings call?",
+      "market_count": 14,
+      "file": "data/events/KXEARNINGSMENTIONMDT-27FEB23.json"
     },
     {
       "event_ticker": "KXEARNINGSMENTIONMETA-27JAN27",
@@ -459,6 +585,12 @@
       "company": "What will Merck say during their next earnings call?",
       "market_count": 14,
       "file": "data/events/KXEARNINGSMENTIONMRK-27FEB02.json"
+    },
+    {
+      "event_ticker": "KXEARNINGSMENTIONMRVL-27MAR04",
+      "company": "What will Marvell Technology, Inc. say during their next earnings call?",
+      "market_count": 17,
+      "file": "data/events/KXEARNINGSMENTIONMRVL-27MAR04.json"
     },
     {
       "event_ticker": "KXEARNINGSMENTIONMS-27JAN14",
@@ -515,6 +647,18 @@
       "file": "data/events/KXEARNINGSMENTIONORCL-26DEC10.json"
     },
     {
+      "event_ticker": "KXEARNINGSMENTIONPANW-27FEB17",
+      "company": "What will Palo Alto Networks say during their next earnings call?",
+      "market_count": 13,
+      "file": "data/events/KXEARNINGSMENTIONPANW-27FEB17.json"
+    },
+    {
+      "event_ticker": "KXEARNINGSMENTIONPATH-27MAR10",
+      "company": "What will UiPath say during their next earnings call?",
+      "market_count": 14,
+      "file": "data/events/KXEARNINGSMENTIONPATH-27MAR10.json"
+    },
+    {
       "event_ticker": "KXEARNINGSMENTIONPEP-27FEB02",
       "company": "What will PepsiCo, Inc. say during their next earnings call?",
       "market_count": 14,
@@ -569,10 +713,28 @@
       "file": "data/events/KXEARNINGSMENTIONRKLB-27FEB25.json"
     },
     {
+      "event_ticker": "KXEARNINGSMENTIONROST-27MAR02",
+      "company": "What will Ross Stores, Inc. say during their next earnings call?",
+      "market_count": 14,
+      "file": "data/events/KXEARNINGSMENTIONROST-27MAR02.json"
+    },
+    {
       "event_ticker": "KXEARNINGSMENTIONRTX-27JAN26",
       "company": "What will RTX say during their next earnings call?",
       "market_count": 12,
       "file": "data/events/KXEARNINGSMENTIONRTX-27JAN26.json"
+    },
+    {
+      "event_ticker": "KXEARNINGSMENTIONRY-27FEB25",
+      "company": "What will Royal Bank of Canada say during their next earnings call?",
+      "market_count": 15,
+      "file": "data/events/KXEARNINGSMENTIONRY-27FEB25.json"
+    },
+    {
+      "event_ticker": "KXEARNINGSMENTIONSBUX-27JAN27",
+      "company": "What will Starbucks Corporation say during their next earnings call?",
+      "market_count": 16,
+      "file": "data/events/KXEARNINGSMENTIONSBUX-27JAN27.json"
     },
     {
       "event_ticker": "KXEARNINGSMENTIONSCHW-27JAN20",
@@ -581,10 +743,22 @@
       "file": "data/events/KXEARNINGSMENTIONSCHW-27JAN20.json"
     },
     {
+      "event_ticker": "KXEARNINGSMENTIONSJM-27FEB25",
+      "company": "What will JM Smucker say during their next earnings call?",
+      "market_count": 15,
+      "file": "data/events/KXEARNINGSMENTIONSJM-27FEB25.json"
+    },
+    {
       "event_ticker": "KXEARNINGSMENTIONSNDK-27JAN28",
       "company": "What will Sandisk say during their next earnings call?",
       "market_count": 13,
       "file": "data/events/KXEARNINGSMENTIONSNDK-27JAN28.json"
+    },
+    {
+      "event_ticker": "KXEARNINGSMENTIONSNOW-27FEB24",
+      "company": "What will Snowflake say during their next earnings call?",
+      "market_count": 15,
+      "file": "data/events/KXEARNINGSMENTIONSNOW-27FEB24.json"
     },
     {
       "event_ticker": "KXEARNINGSMENTIONSPCX-27JAN26",
@@ -629,12 +803,6 @@
       "file": "data/events/KXEARNINGSMENTIONTMUS-27FEB10.json"
     },
     {
-      "event_ticker": "KXEARNINGSMENTIONTOL-26DEC08",
-      "company": "What will Toll Brothers, Inc. say during their next earnings call?",
-      "market_count": 16,
-      "file": "data/events/KXEARNINGSMENTIONTOL-26DEC08.json"
-    },
-    {
       "event_ticker": "KXEARNINGSMENTIONTOST-27FEB11",
       "company": "What will Toast, Inc. say during their next earnings call?",
       "market_count": 9,
@@ -671,6 +839,12 @@
       "file": "data/events/KXEARNINGSMENTIONUBER-27FEB03.json"
     },
     {
+      "event_ticker": "KXEARNINGSMENTIONULTA-27MAR11",
+      "company": "What will Ulta Beauty, Inc. say during their next earnings call?",
+      "market_count": 19,
+      "file": "data/events/KXEARNINGSMENTIONULTA-27MAR11.json"
+    },
+    {
       "event_ticker": "KXEARNINGSMENTIONUNH-27JAN26",
       "company": "What will UnitedHealth Group say during their next earnings call?",
       "market_count": 17,
@@ -683,10 +857,22 @@
       "file": "data/events/KXEARNINGSMENTIONUNP-27JAN26.json"
     },
     {
+      "event_ticker": "KXEARNINGSMENTIONURBN-27FEB24",
+      "company": "What will Urban Outfitters, Inc. say during their next earnings call?",
+      "market_count": 15,
+      "file": "data/events/KXEARNINGSMENTIONURBN-27FEB24.json"
+    },
+    {
       "event_ticker": "KXEARNINGSMENTIONV-27JAN28",
       "company": "What will Visa Inc. say during their next earnings call?",
       "market_count": 15,
       "file": "data/events/KXEARNINGSMENTIONV-27JAN28.json"
+    },
+    {
+      "event_ticker": "KXEARNINGSMENTIONVSCO-27MAR04",
+      "company": "What will Victoria's Secret & Co. say during their next earnings call?",
+      "market_count": 16,
+      "file": "data/events/KXEARNINGSMENTIONVSCO-27MAR04.json"
     },
     {
       "event_ticker": "KXEARNINGSMENTIONVZ-27JAN29",
@@ -719,6 +905,12 @@
       "file": "data/events/KXEARNINGSMENTIONWING-27FEB17.json"
     },
     {
+      "event_ticker": "KXEARNINGSMENTIONWMT-27FEB18",
+      "company": "What will Walmart Inc. say during their next earnings call?",
+      "market_count": 16,
+      "file": "data/events/KXEARNINGSMENTIONWMT-27FEB18.json"
+    },
+    {
       "event_ticker": "KXEARNINGSMENTIONXOM-27JAN29",
       "company": "What will ExxonMobil say during their next earnings call?",
       "market_count": 17,
@@ -735,6 +927,12 @@
       "company": "What will Zeta Global Holdings Corp. say during their next earnings call?",
       "market_count": 13,
       "file": "data/events/KXEARNINGSMENTIONZETA-27FEB23.json"
+    },
+    {
+      "event_ticker": "KXEARNINGSMENTIONZM-27FEB24",
+      "company": "What will Zoom Communications, Inc. say during their next earnings call?",
+      "market_count": 13,
+      "file": "data/events/KXEARNINGSMENTIONZM-27FEB24.json"
     },
     {
       "event_ticker": "KXEARNINGSMENTIONZS-26NOV24",
