@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-08T16:08:29.699211+00:00",
+  "updated": "2026-12-08T17:33:17.349206+00:00",
   "series_count": 216,
-  "event_count": 156,
-  "market_count": 2249,
+  "event_count": 155,
+  "market_count": 2234,
   "events": [
     {
       "event_ticker": "KXEARNINGSMENTIONAAL-27JAN28",
@@ -135,12 +135,6 @@
       "company": "What will American Express Company say during their next earnings call?",
       "market_count": 14,
       "file": "data/events/KXEARNINGSMENTIONAXP-27JAN29.json"
-    },
-    {
-      "event_ticker": "KXEARNINGSMENTIONAZO-26DEC08",
-      "company": "What will AutoZone say during their next earnings call?",
-      "market_count": 15,
-      "file": "data/events/KXEARNINGSMENTIONAZO-26DEC08.json"
     },
     {
       "event_ticker": "KXEARNINGSMENTIONBA-27JAN27",
