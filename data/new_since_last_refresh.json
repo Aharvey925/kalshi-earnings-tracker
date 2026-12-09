@@ -1,7 +1,148 @@
 {
-  "updated": "2026-12-09T12:40:43.574678+00:00",
-  "new_event_count": 0,
-  "new_market_count": 0,
-  "new_events": [],
-  "new_markets": []
+  "updated": "2026-12-09T14:59:05.706277+00:00",
+  "new_event_count": 1,
+  "new_market_count": 19,
+  "new_events": [
+    {
+      "first_seen": "2026-12-09T14:59:05.706277+00:00",
+      "event_ticker": "KXEARNINGSMENTIONTOL-27FEB17",
+      "company": "What will Toll Brothers, Inc. say during their next earnings call?",
+      "contract_count": 19
+    }
+  ],
+  "new_markets": [
+    {
+      "first_seen": "2026-12-09T14:59:05.706277+00:00",
+      "ticker": "KXEARNINGSMENTIONTOL-27FEB17-APAR",
+      "event_ticker": "KXEARNINGSMENTIONTOL-27FEB17",
+      "company": "What will Toll Brothers, Inc. say during their next earnings call?",
+      "yes_ask": "0.9000"
+    },
+    {
+      "first_seen": "2026-12-09T14:59:05.706277+00:00",
+      "ticker": "KXEARNINGSMENTIONTOL-27FEB17-BUFF",
+      "event_ticker": "KXEARNINGSMENTIONTOL-27FEB17",
+      "company": "What will Toll Brothers, Inc. say during their next earnings call?",
+      "yes_ask": "0.9000"
+    },
+    {
+      "first_seen": "2026-12-09T14:59:05.706277+00:00",
+      "ticker": "KXEARNINGSMENTIONTOL-27FEB17-BUYB",
+      "event_ticker": "KXEARNINGSMENTIONTOL-27FEB17",
+      "company": "What will Toll Brothers, Inc. say during their next earnings call?",
+      "yes_ask": "0.9000"
+    },
+    {
+      "first_seen": "2026-12-09T14:59:05.706277+00:00",
+      "ticker": "KXEARNINGSMENTIONTOL-27FEB17-BUYD",
+      "event_ticker": "KXEARNINGSMENTIONTOL-27FEB17",
+      "company": "What will Toll Brothers, Inc. say during their next earnings call?",
+      "yes_ask": "0.9000"
+    },
+    {
+      "first_seen": "2026-12-09T14:59:05.706277+00:00",
+      "ticker": "KXEARNINGSMENTIONTOL-27FEB17-CALI",
+      "event_ticker": "KXEARNINGSMENTIONTOL-27FEB17",
+      "company": "What will Toll Brothers, Inc. say during their next earnings call?",
+      "yes_ask": "0.9000"
+    },
+    {
+      "first_seen": "2026-12-09T14:59:05.706277+00:00",
+      "ticker": "KXEARNINGSMENTIONTOL-27FEB17-CASH",
+      "event_ticker": "KXEARNINGSMENTIONTOL-27FEB17",
+      "company": "What will Toll Brothers, Inc. say during their next earnings call?",
+      "yes_ask": "0.9000"
+    },
+    {
+      "first_seen": "2026-12-09T14:59:05.706277+00:00",
+      "ticker": "KXEARNINGSMENTIONTOL-27FEB17-COMM",
+      "event_ticker": "KXEARNINGSMENTIONTOL-27FEB17",
+      "company": "What will Toll Brothers, Inc. say during their next earnings call?",
+      "yes_ask": "0.9000"
+    },
+    {
+      "first_seen": "2026-12-09T14:59:05.706277+00:00",
+      "ticker": "KXEARNINGSMENTIONTOL-27FEB17-CUST",
+      "event_ticker": "KXEARNINGSMENTIONTOL-27FEB17",
+      "company": "What will Toll Brothers, Inc. say during their next earnings call?",
+      "yes_ask": "0.9000"
+    },
+    {
+      "first_seen": "2026-12-09T14:59:05.706277+00:00",
+      "ticker": "KXEARNINGSMENTIONTOL-27FEB17-CYCL",
+      "event_ticker": "KXEARNINGSMENTIONTOL-27FEB17",
+      "company": "What will Toll Brothers, Inc. say during their next earnings call?",
+      "yes_ask": "0.9000"
+    },
+    {
+      "first_seen": "2026-12-09T14:59:05.706277+00:00",
+      "ticker": "KXEARNINGSMENTIONTOL-27FEB17-FLOR",
+      "event_ticker": "KXEARNINGSMENTIONTOL-27FEB17",
+      "company": "What will Toll Brothers, Inc. say during their next earnings call?",
+      "yes_ask": "0.9000"
+    },
+    {
+      "first_seen": "2026-12-09T14:59:05.706277+00:00",
+      "ticker": "KXEARNINGSMENTIONTOL-27FEB17-IMPA",
+      "event_ticker": "KXEARNINGSMENTIONTOL-27FEB17",
+      "company": "What will Toll Brothers, Inc. say during their next earnings call?",
+      "yes_ask": "0.9000"
+    },
+    {
+      "first_seen": "2026-12-09T14:59:05.706277+00:00",
+      "ticker": "KXEARNINGSMENTIONTOL-27FEB17-INCE",
+      "event_ticker": "KXEARNINGSMENTIONTOL-27FEB17",
+      "company": "What will Toll Brothers, Inc. say during their next earnings call?",
+      "yes_ask": "0.9000"
+    },
+    {
+      "first_seen": "2026-12-09T14:59:05.706277+00:00",
+      "ticker": "KXEARNINGSMENTIONTOL-27FEB17-LAND",
+      "event_ticker": "KXEARNINGSMENTIONTOL-27FEB17",
+      "company": "What will Toll Brothers, Inc. say during their next earnings call?",
+      "yes_ask": "0.9000"
+    },
+    {
+      "first_seen": "2026-12-09T14:59:05.706277+00:00",
+      "ticker": "KXEARNINGSMENTIONTOL-27FEB17-LUMB",
+      "event_ticker": "KXEARNINGSMENTIONTOL-27FEB17",
+      "company": "What will Toll Brothers, Inc. say during their next earnings call?",
+      "yes_ask": "0.9000"
+    },
+    {
+      "first_seen": "2026-12-09T14:59:05.706277+00:00",
+      "ticker": "KXEARNINGSMENTIONTOL-27FEB17-MORT",
+      "event_ticker": "KXEARNINGSMENTIONTOL-27FEB17",
+      "company": "What will Toll Brothers, Inc. say during their next earnings call?",
+      "yes_ask": "0.9000"
+    },
+    {
+      "first_seen": "2026-12-09T14:59:05.706277+00:00",
+      "ticker": "KXEARNINGSMENTIONTOL-27FEB17-MOVE",
+      "event_ticker": "KXEARNINGSMENTIONTOL-27FEB17",
+      "company": "What will Toll Brothers, Inc. say during their next earnings call?",
+      "yes_ask": "0.9000"
+    },
+    {
+      "first_seen": "2026-12-09T14:59:05.706277+00:00",
+      "ticker": "KXEARNINGSMENTIONTOL-27FEB17-SPEC",
+      "event_ticker": "KXEARNINGSMENTIONTOL-27FEB17",
+      "company": "What will Toll Brothers, Inc. say during their next earnings call?",
+      "yes_ask": "0.9000"
+    },
+    {
+      "first_seen": "2026-12-09T14:59:05.706277+00:00",
+      "ticker": "KXEARNINGSMENTIONTOL-27FEB17-SPRI",
+      "event_ticker": "KXEARNINGSMENTIONTOL-27FEB17",
+      "company": "What will Toll Brothers, Inc. say during their next earnings call?",
+      "yes_ask": "0.9000"
+    },
+    {
+      "first_seen": "2026-12-09T14:59:05.706277+00:00",
+      "ticker": "KXEARNINGSMENTIONTOL-27FEB17-TARI",
+      "event_ticker": "KXEARNINGSMENTIONTOL-27FEB17",
+      "company": "What will Toll Brothers, Inc. say during their next earnings call?",
+      "yes_ask": "0.9000"
+    }
+  ]
 }

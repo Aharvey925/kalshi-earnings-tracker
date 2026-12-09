@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-09T12:40:43.574678+00:00",
+  "updated": "2026-12-09T14:59:05.706277+00:00",
   "series_count": 216,
-  "event_count": 153,
-  "market_count": 2207,
+  "event_count": 154,
+  "market_count": 2226,
   "events": [
     {
       "event_ticker": "KXEARNINGSMENTIONAAL-27JAN28",
@@ -783,6 +783,12 @@
       "company": "What will T-Mobile say during their next earnings call?",
       "market_count": 12,
       "file": "data/events/KXEARNINGSMENTIONTMUS-27FEB10.json"
+    },
+    {
+      "event_ticker": "KXEARNINGSMENTIONTOL-27FEB17",
+      "company": "What will Toll Brothers, Inc. say during their next earnings call?",
+      "market_count": 19,
+      "file": "data/events/KXEARNINGSMENTIONTOL-27FEB17.json"
     },
     {
       "event_ticker": "KXEARNINGSMENTIONTOST-27FEB11",
