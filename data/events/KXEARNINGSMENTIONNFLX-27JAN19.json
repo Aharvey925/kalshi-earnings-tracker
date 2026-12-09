@@ -13,10 +13,10 @@
       "yes_ask_dollars": "0.8400",
       "no_bid_dollars": "0.1600",
       "no_ask_dollars": "0.2500",
-      "yes_bid_size_fp": "100.00",
-      "yes_ask_size_fp": "1.00",
-      "last_price_dollars": "0.0000",
-      "volume_fp": "0.00",
+      "yes_bid_size_fp": "96.20",
+      "yes_ask_size_fp": "9.00",
+      "last_price_dollars": "0.7500",
+      "volume_fp": "3.80",
       "close_time": "2027-04-19T21:45:00Z",
       "rules_primary": "If Acquired / Acquisition is said by any Netflix, Inc. representative (including the operator of the call) during the next Netflix, Inc. live earnings call or official broadcast (including the Q+A), then the market resolves to Yes."
     },
@@ -269,9 +269,9 @@
       "no_bid_dollars": "0.6400",
       "no_ask_dollars": "0.7400",
       "yes_bid_size_fp": "530.00",
-      "yes_ask_size_fp": "94.69",
+      "yes_ask_size_fp": "92.04",
       "last_price_dollars": "0.3600",
-      "volume_fp": "183.31",
+      "volume_fp": "185.96",
       "close_time": "2027-04-19T21:45:00Z",
       "rules_primary": "If YouTube is said by any Netflix, Inc. representative (including the operator of the call) during the next Netflix, Inc. live earnings call or official broadcast (including the Q+A), then the market resolves to Yes."
     }
