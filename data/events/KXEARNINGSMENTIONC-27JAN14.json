@@ -184,9 +184,9 @@
       "no_bid_dollars": "0.3800",
       "no_ask_dollars": "0.4800",
       "yes_bid_size_fp": "97.45",
-      "yes_ask_size_fp": "94.31",
+      "yes_ask_size_fp": "93.53",
       "last_price_dollars": "0.6200",
-      "volume_fp": "98.31",
+      "volume_fp": "99.09",
       "close_time": "2027-04-14T16:00:00Z",
       "rules_primary": "If Inflation is said by any Citigroup Inc. representative (including the operator of the call) during the next Citigroup Inc. live earnings call or official broadcast (including the Q+A), then the market resolves to Yes."
     },
@@ -235,9 +235,9 @@
       "no_bid_dollars": "0.7200",
       "no_ask_dollars": "0.8200",
       "yes_bid_size_fp": "99.76",
-      "yes_ask_size_fp": "89.51",
-      "last_price_dollars": "0.1800",
-      "volume_fp": "10.73",
+      "yes_ask_size_fp": "89.48",
+      "last_price_dollars": "0.2800",
+      "volume_fp": "10.76",
       "close_time": "2027-04-14T16:00:00Z",
       "rules_primary": "If Tariff is said by any Citigroup Inc. representative (including the operator of the call) during the next Citigroup Inc. live earnings call or official broadcast (including the Q+A), then the market resolves to Yes."
     }
