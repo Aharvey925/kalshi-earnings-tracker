@@ -31,9 +31,9 @@
       "no_bid_dollars": "0.5500",
       "no_ask_dollars": "0.6000",
       "yes_bid_size_fp": "95.65",
-      "yes_ask_size_fp": "1.42",
-      "last_price_dollars": "0.4000",
-      "volume_fp": "282.54",
+      "yes_ask_size_fp": "28.00",
+      "last_price_dollars": "0.4600",
+      "volume_fp": "293.03",
       "close_time": "2027-04-27T22:00:00Z",
       "rules_primary": "If Agentic AI is said by any IBM representative (including the operator of the call) during the next IBM live earnings call or official broadcast (including the Q+A), then the market resolves to Yes."
     },
