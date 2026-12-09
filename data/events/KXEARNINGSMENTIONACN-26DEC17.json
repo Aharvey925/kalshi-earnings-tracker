@@ -31,9 +31,9 @@
       "no_bid_dollars": "0.4100",
       "no_ask_dollars": "0.5000",
       "yes_bid_size_fp": "100.00",
-      "yes_ask_size_fp": "23.00",
-      "last_price_dollars": "0.4500",
-      "volume_fp": "698.54",
+      "yes_ask_size_fp": "22.94",
+      "last_price_dollars": "0.5900",
+      "volume_fp": "698.60",
       "close_time": "2027-03-31T15:00:00Z",
       "rules_primary": "If Agentic AI is said by any Accenture representative (including the operator of the call) during the next Accenture live earnings call or official broadcast (including the Q+A), then the market resolves to Yes."
     },
