@@ -184,9 +184,9 @@
       "no_bid_dollars": "0.5900",
       "no_ask_dollars": "0.6800",
       "yes_bid_size_fp": "100.00",
-      "yes_ask_size_fp": "25.00",
-      "last_price_dollars": "0.4000",
-      "volume_fp": "181.80",
+      "yes_ask_size_fp": "17.98",
+      "last_price_dollars": "0.4100",
+      "volume_fp": "188.82",
       "close_time": "2027-04-20T15:30:00Z",
       "rules_primary": "If Shutdown / Shut Down is said by any United Airlines Holdings, Inc. representative (including the operator of the call) during the next United Airlines Holdings, Inc. live earnings call or official broadcast (including the Q+A), then the market resolves to Yes."
     },
