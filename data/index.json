@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-11T04:19:49.038454+00:00",
+  "updated": "2026-12-11T21:21:07.508239+00:00",
   "series_count": 216,
-  "event_count": 152,
-  "market_count": 2215,
+  "event_count": 151,
+  "market_count": 2194,
   "events": [
     {
       "event_ticker": "KXEARNINGSMENTIONAAL-27JAN28",
@@ -219,12 +219,6 @@
       "company": "What will ConocoPhillips say during their next earnings call?",
       "market_count": 14,
       "file": "data/events/KXEARNINGSMENTIONCOP-27FEB04.json"
-    },
-    {
-      "event_ticker": "KXEARNINGSMENTIONCOST-26DEC10",
-      "company": "What will Costco say during their next earnings call?",
-      "market_count": 21,
-      "file": "data/events/KXEARNINGSMENTIONCOST-26DEC10.json"
     },
     {
       "event_ticker": "KXEARNINGSMENTIONCRCL-27FEB24",
