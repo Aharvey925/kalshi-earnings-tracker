@@ -132,10 +132,10 @@
       "yes_ask_dollars": "0.0900",
       "no_bid_dollars": "0.9100",
       "no_ask_dollars": "0.9700",
-      "yes_bid_size_fp": "20.00",
+      "yes_bid_size_fp": "15.00",
       "yes_ask_size_fp": "50.00",
-      "last_price_dollars": "0.0000",
-      "volume_fp": "0.00",
+      "last_price_dollars": "0.0300",
+      "volume_fp": "5.00",
       "close_time": "2027-06-02T17:00:00Z",
       "rules_primary": "If Hailey Bieber is said by any Victoria's Secret & Co. representative (including the operator of the call) during the next Victoria's Secret & Co. live earnings call or official broadcast (including the Q+A), then the market resolves to Yes."
     },
