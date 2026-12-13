@@ -218,9 +218,9 @@
       "no_bid_dollars": "0.2500",
       "no_ask_dollars": "0.3200",
       "yes_bid_size_fp": "100.00",
-      "yes_ask_size_fp": "114.83",
+      "yes_ask_size_fp": "109.59",
       "last_price_dollars": "0.7500",
-      "volume_fp": "1591.22",
+      "volume_fp": "1596.46",
       "close_time": "2027-04-21T14:00:00Z",
       "rules_primary": "If TactiFlex is said by any Abbott Laboratories representative (including the operator of the call) during the next Abbott Laboratories live earnings call or official broadcast (including the Q+A), then the market resolves to Yes."
     },

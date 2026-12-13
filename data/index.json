@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-13T03:15:29.512733+00:00",
+  "updated": "2026-12-13T18:22:37.125643+00:00",
   "series_count": 216,
-  "event_count": 151,
-  "market_count": 2194,
+  "event_count": 161,
+  "market_count": 2353,
   "events": [
     {
       "event_ticker": "KXEARNINGSMENTIONAAL-27JAN28",
@@ -39,6 +39,12 @@
       "company": "What will Accenture say during their next earnings call?",
       "market_count": 14,
       "file": "data/events/KXEARNINGSMENTIONACN-26DEC17.json"
+    },
+    {
+      "event_ticker": "KXEARNINGSMENTIONADBE-27MAR11",
+      "company": "What will Adobe say during their next earnings call?",
+      "market_count": 13,
+      "file": "data/events/KXEARNINGSMENTIONADBE-27MAR11.json"
     },
     {
       "event_ticker": "KXEARNINGSMENTIONADI-27FEB17",
@@ -117,6 +123,18 @@
       "company": "What will AST SpaceMobile, Inc. say during their next earnings call?",
       "market_count": 13,
       "file": "data/events/KXEARNINGSMENTIONASTS-27MAR01.json"
+    },
+    {
+      "event_ticker": "KXEARNINGSMENTIONAVAV-27MAR09",
+      "company": "What will AeroVironment say during their next earnings call?",
+      "market_count": 13,
+      "file": "data/events/KXEARNINGSMENTIONAVAV-27MAR09.json"
+    },
+    {
+      "event_ticker": "KXEARNINGSMENTIONAVGO-27MAR03",
+      "company": "What will Broadcom say during their next earnings call?",
+      "market_count": 16,
+      "file": "data/events/KXEARNINGSMENTIONAVGO-27MAR03.json"
     },
     {
       "event_ticker": "KXEARNINGSMENTIONAXP-27JAN29",
@@ -215,10 +233,34 @@
       "file": "data/events/KXEARNINGSMENTIONCCL-26DEC18.json"
     },
     {
+      "event_ticker": "KXEARNINGSMENTIONCHWY-27MAR24",
+      "company": "What will Chewy say during their next earnings call?",
+      "market_count": 16,
+      "file": "data/events/KXEARNINGSMENTIONCHWY-27MAR24.json"
+    },
+    {
+      "event_ticker": "KXEARNINGSMENTIONCIEN-27MAR04",
+      "company": "What will Ciena say during their next earnings call?",
+      "market_count": 16,
+      "file": "data/events/KXEARNINGSMENTIONCIEN-27MAR04.json"
+    },
+    {
+      "event_ticker": "KXEARNINGSMENTIONCMG-27FEB02",
+      "company": "What will Chipotle Mexican Grill, Inc. say during their next earnings call?",
+      "market_count": 16,
+      "file": "data/events/KXEARNINGSMENTIONCMG-27FEB02.json"
+    },
+    {
       "event_ticker": "KXEARNINGSMENTIONCOP-27FEB04",
       "company": "What will ConocoPhillips say during their next earnings call?",
       "market_count": 14,
       "file": "data/events/KXEARNINGSMENTIONCOP-27FEB04.json"
+    },
+    {
+      "event_ticker": "KXEARNINGSMENTIONCOST-27MAR04",
+      "company": "What will Costco say during their next earnings call?",
+      "market_count": 21,
+      "file": "data/events/KXEARNINGSMENTIONCOST-27MAR04.json"
     },
     {
       "event_ticker": "KXEARNINGSMENTIONCRCL-27FEB24",
@@ -503,6 +545,12 @@
       "file": "data/events/KXEARNINGSMENTIONLUCID-27FEB23.json"
     },
     {
+      "event_ticker": "KXEARNINGSMENTIONLULU-27MAR25",
+      "company": "What will Lululemon say during their next earnings call?",
+      "market_count": 13,
+      "file": "data/events/KXEARNINGSMENTIONLULU-27MAR25.json"
+    },
+    {
       "event_ticker": "KXEARNINGSMENTIONM-27MAR17",
       "company": "What will Macy's say during their next earnings call?",
       "market_count": 14,
@@ -567,6 +615,12 @@
       "company": "What will Microsoft Corporation say during their next earnings call?",
       "market_count": 17,
       "file": "data/events/KXEARNINGSMENTIONMSFT-27JAN27.json"
+    },
+    {
+      "event_ticker": "KXEARNINGSMENTIONMTN-27MAR08",
+      "company": "What will Vail Resorts, Inc. say during their next earnings call?",
+      "market_count": 16,
+      "file": "data/events/KXEARNINGSMENTIONMTN-27MAR08.json"
     },
     {
       "event_ticker": "KXEARNINGSMENTIONNEE-27JAN26",
@@ -651,6 +705,12 @@
       "company": "What will Prologis say during their next earnings call?",
       "market_count": 11,
       "file": "data/events/KXEARNINGSMENTIONPLD-27JAN20.json"
+    },
+    {
+      "event_ticker": "KXEARNINGSMENTIONPLTR-27FEB01",
+      "company": "What will Palantir say during their next earnings call?",
+      "market_count": 19,
+      "file": "data/events/KXEARNINGSMENTIONPLTR-27FEB01.json"
     },
     {
       "event_ticker": "KXEARNINGSMENTIONPM-27FEB05",
