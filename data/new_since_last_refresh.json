@@ -1,1182 +1,134 @@
 {
-  "updated": "2026-12-13T18:22:37.125643+00:00",
-  "new_event_count": 10,
-  "new_market_count": 159,
+  "updated": "2026-12-14T08:14:20.021599+00:00",
+  "new_event_count": 1,
+  "new_market_count": 17,
   "new_events": [
     {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "event_ticker": "KXEARNINGSMENTIONADBE-27MAR11",
-      "company": "What will Adobe say during their next earnings call?",
-      "contract_count": 13
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "event_ticker": "KXEARNINGSMENTIONAVAV-27MAR09",
-      "company": "What will AeroVironment say during their next earnings call?",
-      "contract_count": 13
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "event_ticker": "KXEARNINGSMENTIONAVGO-27MAR03",
-      "company": "What will Broadcom say during their next earnings call?",
-      "contract_count": 16
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "event_ticker": "KXEARNINGSMENTIONCHWY-27MAR24",
-      "company": "What will Chewy say during their next earnings call?",
-      "contract_count": 16
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "event_ticker": "KXEARNINGSMENTIONCIEN-27MAR04",
-      "company": "What will Ciena say during their next earnings call?",
-      "contract_count": 16
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "event_ticker": "KXEARNINGSMENTIONCMG-27FEB02",
-      "company": "What will Chipotle Mexican Grill, Inc. say during their next earnings call?",
-      "contract_count": 16
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "event_ticker": "KXEARNINGSMENTIONCOST-27MAR04",
-      "company": "What will Costco say during their next earnings call?",
-      "contract_count": 21
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "event_ticker": "KXEARNINGSMENTIONLULU-27MAR25",
-      "company": "What will Lululemon say during their next earnings call?",
-      "contract_count": 13
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "event_ticker": "KXEARNINGSMENTIONMTN-27MAR08",
-      "company": "What will Vail Resorts, Inc. say during their next earnings call?",
-      "contract_count": 16
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "event_ticker": "KXEARNINGSMENTIONPLTR-27FEB01",
-      "company": "What will Palantir say during their next earnings call?",
-      "contract_count": 19
+      "first_seen": "2026-12-14T08:14:20.021599+00:00",
+      "event_ticker": "KXEARNINGSMENTIONMU-26DEC17",
+      "company": "What will Micron Technology, Inc. say during their next post earnings analyst call?",
+      "contract_count": 17
     }
   ],
   "new_markets": [
     {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONADBE-27MAR11-3D",
-      "event_ticker": "KXEARNINGSMENTIONADBE-27MAR11",
-      "company": "What will Adobe say during their next earnings call?",
-      "yes_ask": "0.6100"
+      "first_seen": "2026-12-14T08:14:20.021599+00:00",
+      "ticker": "KXEARNINGSMENTIONMU-26DEC17-AGEN",
+      "event_ticker": "KXEARNINGSMENTIONMU-26DEC17",
+      "company": "What will Micron Technology, Inc. say during their next post earnings analyst call?",
+      "yes_ask": "0.6800"
     },
     {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONADBE-27MAR11-AIFI",
-      "event_ticker": "KXEARNINGSMENTIONADBE-27MAR11",
-      "company": "What will Adobe say during their next earnings call?",
-      "yes_ask": "0.3400"
+      "first_seen": "2026-12-14T08:14:20.021599+00:00",
+      "ticker": "KXEARNINGSMENTIONMU-26DEC17-BUYB",
+      "event_ticker": "KXEARNINGSMENTIONMU-26DEC17",
+      "company": "What will Micron Technology, Inc. say during their next post earnings analyst call?",
+      "yes_ask": "0.6000"
     },
     {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONADBE-27MAR11-ANTH",
-      "event_ticker": "KXEARNINGSMENTIONADBE-27MAR11",
-      "company": "What will Adobe say during their next earnings call?",
-      "yes_ask": "0.6600"
+      "first_seen": "2026-12-14T08:14:20.021599+00:00",
+      "ticker": "KXEARNINGSMENTIONMU-26DEC17-CHIN",
+      "event_ticker": "KXEARNINGSMENTIONMU-26DEC17",
+      "company": "What will Micron Technology, Inc. say during their next post earnings analyst call?",
+      "yes_ask": "0.5100"
     },
     {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONADBE-27MAR11-BRAN",
-      "event_ticker": "KXEARNINGSMENTIONADBE-27MAR11",
-      "company": "What will Adobe say during their next earnings call?",
-      "yes_ask": "0.9100"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONADBE-27MAR11-CUST",
-      "event_ticker": "KXEARNINGSMENTIONADBE-27MAR11",
-      "company": "What will Adobe say during their next earnings call?",
-      "yes_ask": "0.4900"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONADBE-27MAR11-CXO",
-      "event_ticker": "KXEARNINGSMENTIONADBE-27MAR11",
-      "company": "What will Adobe say during their next earnings call?",
-      "yes_ask": "0.9600"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONADBE-27MAR11-DISN",
-      "event_ticker": "KXEARNINGSMENTIONADBE-27MAR11",
-      "company": "What will Adobe say during their next earnings call?",
-      "yes_ask": "0.3900"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONADBE-27MAR11-GENE",
-      "event_ticker": "KXEARNINGSMENTIONADBE-27MAR11",
-      "company": "What will Adobe say during their next earnings call?",
-      "yes_ask": "0.2900"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONADBE-27MAR11-GENS",
-      "event_ticker": "KXEARNINGSMENTIONADBE-27MAR11",
-      "company": "What will Adobe say during their next earnings call?",
-      "yes_ask": "0.9000"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONADBE-27MAR11-NVID",
-      "event_ticker": "KXEARNINGSMENTIONADBE-27MAR11",
-      "company": "What will Adobe say during their next earnings call?",
-      "yes_ask": "0.3900"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONADBE-27MAR11-OPEN",
-      "event_ticker": "KXEARNINGSMENTIONADBE-27MAR11",
-      "company": "What will Adobe say during their next earnings call?",
-      "yes_ask": "0.8100"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONADBE-27MAR11-SEMR",
-      "event_ticker": "KXEARNINGSMENTIONADBE-27MAR11",
-      "company": "What will Adobe say during their next earnings call?",
-      "yes_ask": "0.8700"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONADBE-27MAR11-TOPA",
-      "event_ticker": "KXEARNINGSMENTIONADBE-27MAR11",
-      "company": "What will Adobe say during their next earnings call?",
-      "yes_ask": "0.2600"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONAVAV-27MAR09-BLUE",
-      "event_ticker": "KXEARNINGSMENTIONAVAV-27MAR09",
-      "company": "What will AeroVironment say during their next earnings call?",
-      "yes_ask": "0.1600"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONAVAV-27MAR09-BOOK",
-      "event_ticker": "KXEARNINGSMENTIONAVAV-27MAR09",
-      "company": "What will AeroVironment say during their next earnings call?",
-      "yes_ask": "0.6200"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONAVAV-27MAR09-CONT",
-      "event_ticker": "KXEARNINGSMENTIONAVAV-27MAR09",
-      "company": "What will AeroVironment say during their next earnings call?",
-      "yes_ask": "0.3500"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONAVAV-27MAR09-FUND",
-      "event_ticker": "KXEARNINGSMENTIONAVAV-27MAR09",
-      "company": "What will AeroVironment say during their next earnings call?",
-      "yes_ask": "0.9100"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONAVAV-27MAR09-GOLD",
-      "event_ticker": "KXEARNINGSMENTIONAVAV-27MAR09",
-      "company": "What will AeroVironment say during their next earnings call?",
-      "yes_ask": "0.8000"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONAVAV-27MAR09-IRAN",
-      "event_ticker": "KXEARNINGSMENTIONAVAV-27MAR09",
-      "company": "What will AeroVironment say during their next earnings call?",
-      "yes_ask": "0.7600"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONAVAV-27MAR09-ORBI",
-      "event_ticker": "KXEARNINGSMENTIONAVAV-27MAR09",
-      "company": "What will AeroVironment say during their next earnings call?",
-      "yes_ask": "0.1300"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONAVAV-27MAR09-REDD",
-      "event_ticker": "KXEARNINGSMENTIONAVAV-27MAR09",
-      "company": "What will AeroVironment say during their next earnings call?",
-      "yes_ask": "0.2300"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONAVAV-27MAR09-ROBO",
-      "event_ticker": "KXEARNINGSMENTIONAVAV-27MAR09",
-      "company": "What will AeroVironment say during their next earnings call?",
-      "yes_ask": "0.1600"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONAVAV-27MAR09-SPAC",
-      "event_ticker": "KXEARNINGSMENTIONAVAV-27MAR09",
-      "company": "What will AeroVironment say during their next earnings call?",
-      "yes_ask": "0.1900"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONAVAV-27MAR09-SUPP",
-      "event_ticker": "KXEARNINGSMENTIONAVAV-27MAR09",
-      "company": "What will AeroVironment say during their next earnings call?",
-      "yes_ask": "0.7400"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONAVAV-27MAR09-TAIL",
-      "event_ticker": "KXEARNINGSMENTIONAVAV-27MAR09",
-      "company": "What will AeroVironment say during their next earnings call?",
-      "yes_ask": "0.4400"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONAVAV-27MAR09-TAIW",
-      "event_ticker": "KXEARNINGSMENTIONAVAV-27MAR09",
-      "company": "What will AeroVironment say during their next earnings call?",
-      "yes_ask": "0.2900"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONAVGO-27MAR03-ANTH",
-      "event_ticker": "KXEARNINGSMENTIONAVGO-27MAR03",
-      "company": "What will Broadcom say during their next earnings call?",
-      "yes_ask": "0.7200"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONAVGO-27MAR03-BACK",
-      "event_ticker": "KXEARNINGSMENTIONAVGO-27MAR03",
-      "company": "What will Broadcom say during their next earnings call?",
-      "yes_ask": "0.3500"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONAVGO-27MAR03-CUST",
-      "event_ticker": "KXEARNINGSMENTIONAVGO-27MAR03",
-      "company": "What will Broadcom say during their next earnings call?",
-      "yes_ask": "0.8200"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONAVGO-27MAR03-ETHE",
-      "event_ticker": "KXEARNINGSMENTIONAVGO-27MAR03",
-      "company": "What will Broadcom say during their next earnings call?",
-      "yes_ask": "0.8500"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONAVGO-27MAR03-GOOG",
-      "event_ticker": "KXEARNINGSMENTIONAVGO-27MAR03",
-      "company": "What will Broadcom say during their next earnings call?",
+      "first_seen": "2026-12-14T08:14:20.021599+00:00",
+      "ticker": "KXEARNINGSMENTIONMU-26DEC17-DATA",
+      "event_ticker": "KXEARNINGSMENTIONMU-26DEC17",
+      "company": "What will Micron Technology, Inc. say during their next post earnings analyst call?",
       "yes_ask": "0.6400"
     },
     {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONAVGO-27MAR03-IRON",
-      "event_ticker": "KXEARNINGSMENTIONAVGO-27MAR03",
-      "company": "What will Broadcom say during their next earnings call?",
-      "yes_ask": "0.5700"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONAVGO-27MAR03-META",
-      "event_ticker": "KXEARNINGSMENTIONAVGO-27MAR03",
-      "company": "What will Broadcom say during their next earnings call?",
-      "yes_ask": "0.5400"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONAVGO-27MAR03-OPEN",
-      "event_ticker": "KXEARNINGSMENTIONAVGO-27MAR03",
-      "company": "What will Broadcom say during their next earnings call?",
-      "yes_ask": "0.8400"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONAVGO-27MAR03-OPENA",
-      "event_ticker": "KXEARNINGSMENTIONAVGO-27MAR03",
-      "company": "What will Broadcom say during their next earnings call?",
-      "yes_ask": "0.7500"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONAVGO-27MAR03-OPTI",
-      "event_ticker": "KXEARNINGSMENTIONAVGO-27MAR03",
-      "company": "What will Broadcom say during their next earnings call?",
+      "first_seen": "2026-12-14T08:14:20.021599+00:00",
+      "ticker": "KXEARNINGSMENTIONMU-26DEC17-HBM4",
+      "event_ticker": "KXEARNINGSMENTIONMU-26DEC17",
+      "company": "What will Micron Technology, Inc. say during their next post earnings analyst call?",
       "yes_ask": "0.9600"
     },
     {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONAVGO-27MAR03-SERD",
-      "event_ticker": "KXEARNINGSMENTIONAVGO-27MAR03",
-      "company": "What will Broadcom say during their next earnings call?",
-      "yes_ask": "0.9600"
+      "first_seen": "2026-12-14T08:14:20.021599+00:00",
+      "ticker": "KXEARNINGSMENTIONMU-26DEC17-HYPE",
+      "event_ticker": "KXEARNINGSMENTIONMU-26DEC17",
+      "company": "What will Micron Technology, Inc. say during their next post earnings analyst call?",
+      "yes_ask": "0.4500"
     },
     {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONAVGO-27MAR03-SHAR",
-      "event_ticker": "KXEARNINGSMENTIONAVGO-27MAR03",
-      "company": "What will Broadcom say during their next earnings call?",
-      "yes_ask": "0.5600"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONAVGO-27MAR03-TOMA",
-      "event_ticker": "KXEARNINGSMENTIONAVGO-27MAR03",
-      "company": "What will Broadcom say during their next earnings call?",
-      "yes_ask": "0.7300"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONAVGO-27MAR03-TOMAH",
-      "event_ticker": "KXEARNINGSMENTIONAVGO-27MAR03",
-      "company": "What will Broadcom say during their next earnings call?",
-      "yes_ask": "0.5800"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONAVGO-27MAR03-VCF",
-      "event_ticker": "KXEARNINGSMENTIONAVGO-27MAR03",
-      "company": "What will Broadcom say during their next earnings call?",
-      "yes_ask": "0.7800"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONAVGO-27MAR03-VMWA",
-      "event_ticker": "KXEARNINGSMENTIONAVGO-27MAR03",
-      "company": "What will Broadcom say during their next earnings call?",
-      "yes_ask": "0.9500"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCHWY-27MAR24-AUTO",
-      "event_ticker": "KXEARNINGSMENTIONCHWY-27MAR24",
-      "company": "What will Chewy say during their next earnings call?",
-      "yes_ask": "0.8500"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCHWY-27MAR24-AUTOS",
-      "event_ticker": "KXEARNINGSMENTIONCHWY-27MAR24",
-      "company": "What will Chewy say during their next earnings call?",
-      "yes_ask": "0.9200"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCHWY-27MAR24-BCPA",
-      "event_ticker": "KXEARNINGSMENTIONCHWY-27MAR24",
-      "company": "What will Chewy say during their next earnings call?",
-      "yes_ask": "0.1200"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCHWY-27MAR24-CHEW",
-      "event_ticker": "KXEARNINGSMENTIONCHWY-27MAR24",
-      "company": "What will Chewy say during their next earnings call?",
-      "yes_ask": "0.9800"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCHWY-27MAR24-FUEL",
-      "event_ticker": "KXEARNINGSMENTIONCHWY-27MAR24",
-      "company": "What will Chewy say during their next earnings call?",
-      "yes_ask": "0.3400"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCHWY-27MAR24-HEAD",
-      "event_ticker": "KXEARNINGSMENTIONCHWY-27MAR24",
-      "company": "What will Chewy say during their next earnings call?",
-      "yes_ask": "0.8500"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCHWY-27MAR24-HOLI",
-      "event_ticker": "KXEARNINGSMENTIONCHWY-27MAR24",
-      "company": "What will Chewy say during their next earnings call?",
-      "yes_ask": "0.8000"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCHWY-27MAR24-LOYA",
-      "event_ticker": "KXEARNINGSMENTIONCHWY-27MAR24",
-      "company": "What will Chewy say during their next earnings call?",
-      "yes_ask": "0.4000"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCHWY-27MAR24-MEMB",
-      "event_ticker": "KXEARNINGSMENTIONCHWY-27MAR24",
-      "company": "What will Chewy say during their next earnings call?",
-      "yes_ask": "0.6700"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCHWY-27MAR24-MODE",
-      "event_ticker": "KXEARNINGSMENTIONCHWY-27MAR24",
-      "company": "What will Chewy say during their next earnings call?",
-      "yes_ask": "0.9500"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCHWY-27MAR24-PETH",
-      "event_ticker": "KXEARNINGSMENTIONCHWY-27MAR24",
-      "company": "What will Chewy say during their next earnings call?",
-      "yes_ask": "0.7500"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCHWY-27MAR24-RETA",
-      "event_ticker": "KXEARNINGSMENTIONCHWY-27MAR24",
-      "company": "What will Chewy say during their next earnings call?",
-      "yes_ask": "0.3900"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCHWY-27MAR24-SHAR",
-      "event_ticker": "KXEARNINGSMENTIONCHWY-27MAR24",
-      "company": "What will Chewy say during their next earnings call?",
-      "yes_ask": "0.8400"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCHWY-27MAR24-SMAR",
-      "event_ticker": "KXEARNINGSMENTIONCHWY-27MAR24",
-      "company": "What will Chewy say during their next earnings call?",
-      "yes_ask": "0.8700"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCHWY-27MAR24-TAIL",
-      "event_ticker": "KXEARNINGSMENTIONCHWY-27MAR24",
-      "company": "What will Chewy say during their next earnings call?",
-      "yes_ask": "0.7800"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCHWY-27MAR24-VETC",
-      "event_ticker": "KXEARNINGSMENTIONCHWY-27MAR24",
-      "company": "What will Chewy say during their next earnings call?",
-      "yes_ask": "0.9900"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCIEN-27MAR04-COHE",
-      "event_ticker": "KXEARNINGSMENTIONCIEN-27MAR04",
-      "company": "What will Ciena say during their next earnings call?",
-      "yes_ask": "0.3900"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCIEN-27MAR04-DCOM",
-      "event_ticker": "KXEARNINGSMENTIONCIEN-27MAR04",
-      "company": "What will Ciena say during their next earnings call?",
-      "yes_ask": "0.8200"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCIEN-27MAR04-HEAD",
-      "event_ticker": "KXEARNINGSMENTIONCIEN-27MAR04",
-      "company": "What will Ciena say during their next earnings call?",
-      "yes_ask": "0.5600"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCIEN-27MAR04-HYPE",
-      "event_ticker": "KXEARNINGSMENTIONCIEN-27MAR04",
-      "company": "What will Ciena say during their next earnings call?",
-      "yes_ask": "0.9800"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCIEN-27MAR04-INDI",
-      "event_ticker": "KXEARNINGSMENTIONCIEN-27MAR04",
-      "company": "What will Ciena say during their next earnings call?",
-      "yes_ask": "0.9100"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCIEN-27MAR04-INVE",
-      "event_ticker": "KXEARNINGSMENTIONCIEN-27MAR04",
-      "company": "What will Ciena say during their next earnings call?",
-      "yes_ask": "0.8300"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCIEN-27MAR04-MARK",
-      "event_ticker": "KXEARNINGSMENTIONCIEN-27MAR04",
-      "company": "What will Ciena say during their next earnings call?",
-      "yes_ask": "0.7600"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCIEN-27MAR04-MULT",
-      "event_ticker": "KXEARNINGSMENTIONCIEN-27MAR04",
-      "company": "What will Ciena say during their next earnings call?",
-      "yes_ask": "0.9900"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCIEN-27MAR04-NEOS",
-      "event_ticker": "KXEARNINGSMENTIONCIEN-27MAR04",
-      "company": "What will Ciena say during their next earnings call?",
-      "yes_ask": "0.8900"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCIEN-27MAR04-PLUG",
-      "event_ticker": "KXEARNINGSMENTIONCIEN-27MAR04",
-      "company": "What will Ciena say during their next earnings call?",
-      "yes_ask": "0.7400"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCIEN-27MAR04-QUAN",
-      "event_ticker": "KXEARNINGSMENTIONCIEN-27MAR04",
-      "company": "What will Ciena say during their next earnings call?",
-      "yes_ask": "0.0900"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCIEN-27MAR04-RLS",
-      "event_ticker": "KXEARNINGSMENTIONCIEN-27MAR04",
-      "company": "What will Ciena say during their next earnings call?",
-      "yes_ask": "0.9900"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCIEN-27MAR04-SHAR",
-      "event_ticker": "KXEARNINGSMENTIONCIEN-27MAR04",
-      "company": "What will Ciena say during their next earnings call?",
-      "yes_ask": "0.2400"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCIEN-27MAR04-SUBS",
-      "event_ticker": "KXEARNINGSMENTIONCIEN-27MAR04",
-      "company": "What will Ciena say during their next earnings call?",
-      "yes_ask": "0.7200"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCIEN-27MAR04-TARI",
-      "event_ticker": "KXEARNINGSMENTIONCIEN-27MAR04",
-      "company": "What will Ciena say during their next earnings call?",
-      "yes_ask": "0.4300"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCIEN-27MAR04-WAVE",
-      "event_ticker": "KXEARNINGSMENTIONCIEN-27MAR04",
-      "company": "What will Ciena say during their next earnings call?",
-      "yes_ask": "0.9500"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCMG-27FEB02-ALPA",
-      "event_ticker": "KXEARNINGSMENTIONCMG-27FEB02",
-      "company": "What will Chipotle Mexican Grill, Inc. say during their next earnings call?",
-      "yes_ask": "0.3800"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCMG-27FEB02-AUTO",
-      "event_ticker": "KXEARNINGSMENTIONCMG-27FEB02",
-      "company": "What will Chipotle Mexican Grill, Inc. say during their next earnings call?",
-      "yes_ask": "0.1500"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCMG-27FEB02-BRIS",
-      "event_ticker": "KXEARNINGSMENTIONCMG-27FEB02",
-      "company": "What will Chipotle Mexican Grill, Inc. say during their next earnings call?",
-      "yes_ask": "0.3500"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCMG-27FEB02-CARN",
-      "event_ticker": "KXEARNINGSMENTIONCMG-27FEB02",
-      "company": "What will Chipotle Mexican Grill, Inc. say during their next earnings call?",
-      "yes_ask": "0.1700"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCMG-27FEB02-CHIL",
-      "event_ticker": "KXEARNINGSMENTIONCMG-27FEB02",
-      "company": "What will Chipotle Mexican Grill, Inc. say during their next earnings call?",
-      "yes_ask": "0.2500"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCMG-27FEB02-CHIP",
-      "event_ticker": "KXEARNINGSMENTIONCMG-27FEB02",
-      "company": "What will Chipotle Mexican Grill, Inc. say during their next earnings call?",
-      "yes_ask": "0.9900"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCMG-27FEB02-CHIPO",
-      "event_ticker": "KXEARNINGSMENTIONCMG-27FEB02",
-      "company": "What will Chipotle Mexican Grill, Inc. say during their next earnings call?",
-      "yes_ask": "0.7700"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCMG-27FEB02-CILA",
-      "event_ticker": "KXEARNINGSMENTIONCMG-27FEB02",
-      "company": "What will Chipotle Mexican Grill, Inc. say during their next earnings call?",
-      "yes_ask": "0.8800"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCMG-27FEB02-FAMI",
-      "event_ticker": "KXEARNINGSMENTIONCMG-27FEB02",
-      "company": "What will Chipotle Mexican Grill, Inc. say during their next earnings call?",
-      "yes_ask": "0.8400"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCMG-27FEB02-HEAD",
-      "event_ticker": "KXEARNINGSMENTIONCMG-27FEB02",
-      "company": "What will Chipotle Mexican Grill, Inc. say during their next earnings call?",
-      "yes_ask": "0.6700"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCMG-27FEB02-HEEP",
-      "event_ticker": "KXEARNINGSMENTIONCMG-27FEB02",
-      "company": "What will Chipotle Mexican Grill, Inc. say during their next earnings call?",
-      "yes_ask": "0.6900"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCMG-27FEB02-INFL",
-      "event_ticker": "KXEARNINGSMENTIONCMG-27FEB02",
-      "company": "What will Chipotle Mexican Grill, Inc. say during their next earnings call?",
-      "yes_ask": "0.9900"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCMG-27FEB02-IRAN",
-      "event_ticker": "KXEARNINGSMENTIONCMG-27FEB02",
-      "company": "What will Chipotle Mexican Grill, Inc. say during their next earnings call?",
-      "yes_ask": "0.9400"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCMG-27FEB02-SHAR",
-      "event_ticker": "KXEARNINGSMENTIONCMG-27FEB02",
-      "company": "What will Chipotle Mexican Grill, Inc. say during their next earnings call?",
-      "yes_ask": "0.3900"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCMG-27FEB02-SUPP",
-      "event_ticker": "KXEARNINGSMENTIONCMG-27FEB02",
-      "company": "What will Chipotle Mexican Grill, Inc. say during their next earnings call?",
-      "yes_ask": "0.4600"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCMG-27FEB02-TARI",
-      "event_ticker": "KXEARNINGSMENTIONCMG-27FEB02",
-      "company": "What will Chipotle Mexican Grill, Inc. say during their next earnings call?",
-      "yes_ask": "0.5400"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCOST-27MAR04-BUYB",
-      "event_ticker": "KXEARNINGSMENTIONCOST-27MAR04",
-      "company": "What will Costco say during their next earnings call?",
-      "yes_ask": "0.3400"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCOST-27MAR04-CHUR",
-      "event_ticker": "KXEARNINGSMENTIONCOST-27MAR04",
-      "company": "What will Costco say during their next earnings call?",
-      "yes_ask": "0.1400"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCOST-27MAR04-DIGI",
-      "event_ticker": "KXEARNINGSMENTIONCOST-27MAR04",
-      "company": "What will Costco say during their next earnings call?",
-      "yes_ask": "0.5400"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCOST-27MAR04-DIVI",
-      "event_ticker": "KXEARNINGSMENTIONCOST-27MAR04",
-      "company": "What will Costco say during their next earnings call?",
-      "yes_ask": "0.7900"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCOST-27MAR04-EXPA",
-      "event_ticker": "KXEARNINGSMENTIONCOST-27MAR04",
-      "company": "What will Costco say during their next earnings call?",
-      "yes_ask": "0.8800"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCOST-27MAR04-GLP1",
-      "event_ticker": "KXEARNINGSMENTIONCOST-27MAR04",
-      "company": "What will Costco say during their next earnings call?",
-      "yes_ask": "0.3400"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCOST-27MAR04-GOLD",
-      "event_ticker": "KXEARNINGSMENTIONCOST-27MAR04",
-      "company": "What will Costco say during their next earnings call?",
-      "yes_ask": "0.1900"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCOST-27MAR04-HOLI",
-      "event_ticker": "KXEARNINGSMENTIONCOST-27MAR04",
-      "company": "What will Costco say during their next earnings call?",
+      "first_seen": "2026-12-14T08:14:20.021599+00:00",
+      "ticker": "KXEARNINGSMENTIONMU-26DEC17-IDAH",
+      "event_ticker": "KXEARNINGSMENTIONMU-26DEC17",
+      "company": "What will Micron Technology, Inc. say during their next post earnings analyst call?",
       "yes_ask": "0.8600"
     },
     {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCOST-27MAR04-HOTD",
-      "event_ticker": "KXEARNINGSMENTIONCOST-27MAR04",
-      "company": "What will Costco say during their next earnings call?",
-      "yes_ask": "0.2400"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCOST-27MAR04-INFL",
-      "event_ticker": "KXEARNINGSMENTIONCOST-27MAR04",
-      "company": "What will Costco say during their next earnings call?",
-      "yes_ask": "0.9800"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCOST-27MAR04-INST",
-      "event_ticker": "KXEARNINGSMENTIONCOST-27MAR04",
-      "company": "What will Costco say during their next earnings call?",
-      "yes_ask": "0.8400"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCOST-27MAR04-IRAN",
-      "event_ticker": "KXEARNINGSMENTIONCOST-27MAR04",
-      "company": "What will Costco say during their next earnings call?",
-      "yes_ask": "0.4900"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCOST-27MAR04-KIRK",
-      "event_ticker": "KXEARNINGSMENTIONCOST-27MAR04",
-      "company": "What will Costco say during their next earnings call?",
-      "yes_ask": "0.9900"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCOST-27MAR04-MEMB",
-      "event_ticker": "KXEARNINGSMENTIONCOST-27MAR04",
-      "company": "What will Costco say during their next earnings call?",
-      "yes_ask": "0.9900"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCOST-27MAR04-RENE",
-      "event_ticker": "KXEARNINGSMENTIONCOST-27MAR04",
-      "company": "What will Costco say during their next earnings call?",
-      "yes_ask": "0.9900"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCOST-27MAR04-REVE",
-      "event_ticker": "KXEARNINGSMENTIONCOST-27MAR04",
-      "company": "What will Costco say during their next earnings call?",
-      "yes_ask": "0.6400"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCOST-27MAR04-SPEC",
-      "event_ticker": "KXEARNINGSMENTIONCOST-27MAR04",
-      "company": "What will Costco say during their next earnings call?",
-      "yes_ask": "0.7400"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCOST-27MAR04-TARI",
-      "event_ticker": "KXEARNINGSMENTIONCOST-27MAR04",
-      "company": "What will Costco say during their next earnings call?",
-      "yes_ask": "0.9400"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCOST-27MAR04-TARIF",
-      "event_ticker": "KXEARNINGSMENTIONCOST-27MAR04",
-      "company": "What will Costco say during their next earnings call?",
-      "yes_ask": "0.5200"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCOST-27MAR04-UBER",
-      "event_ticker": "KXEARNINGSMENTIONCOST-27MAR04",
-      "company": "What will Costco say during their next earnings call?",
-      "yes_ask": "0.8400"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONCOST-27MAR04-VALU",
-      "event_ticker": "KXEARNINGSMENTIONCOST-27MAR04",
-      "company": "What will Costco say during their next earnings call?",
-      "yes_ask": "0.2900"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONLULU-27MAR25-DAYD",
-      "event_ticker": "KXEARNINGSMENTIONLULU-27MAR25",
-      "company": "What will Lululemon say during their next earnings call?",
-      "yes_ask": "0.1400"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONLULU-27MAR25-FOOT",
-      "event_ticker": "KXEARNINGSMENTIONLULU-27MAR25",
-      "company": "What will Lululemon say during their next earnings call?",
-      "yes_ask": "0.8200"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONLULU-27MAR25-HEAD",
-      "event_ticker": "KXEARNINGSMENTIONLULU-27MAR25",
-      "company": "What will Lululemon say during their next earnings call?",
-      "yes_ask": "0.5400"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONLULU-27MAR25-HOLI",
-      "event_ticker": "KXEARNINGSMENTIONLULU-27MAR25",
-      "company": "What will Lululemon say during their next earnings call?",
-      "yes_ask": "0.5400"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONLULU-27MAR25-IRAN",
-      "event_ticker": "KXEARNINGSMENTIONLULU-27MAR25",
-      "company": "What will Lululemon say during their next earnings call?",
-      "yes_ask": "0.1900"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONLULU-27MAR25-LIKE",
-      "event_ticker": "KXEARNINGSMENTIONLULU-27MAR25",
-      "company": "What will Lululemon say during their next earnings call?",
-      "yes_ask": "0.0800"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONLULU-27MAR25-MARA",
-      "event_ticker": "KXEARNINGSMENTIONLULU-27MAR25",
-      "company": "What will Lululemon say during their next earnings call?",
-      "yes_ask": "0.6300"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONLULU-27MAR25-MEMB",
-      "event_ticker": "KXEARNINGSMENTIONLULU-27MAR25",
-      "company": "What will Lululemon say during their next earnings call?",
-      "yes_ask": "0.1800"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONLULU-27MAR25-NEWN",
-      "event_ticker": "KXEARNINGSMENTIONLULU-27MAR25",
-      "company": "What will Lululemon say during their next earnings call?",
-      "yes_ask": "0.4700"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONLULU-27MAR25-RESE",
-      "event_ticker": "KXEARNINGSMENTIONLULU-27MAR25",
-      "company": "What will Lululemon say during their next earnings call?",
-      "yes_ask": "0.7100"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONLULU-27MAR25-SKUR",
-      "event_ticker": "KXEARNINGSMENTIONLULU-27MAR25",
-      "company": "What will Lululemon say during their next earnings call?",
-      "yes_ask": "0.6500"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONLULU-27MAR25-TARI",
-      "event_ticker": "KXEARNINGSMENTIONLULU-27MAR25",
-      "company": "What will Lululemon say during their next earnings call?",
-      "yes_ask": "0.8900"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONLULU-27MAR25-VENT",
-      "event_ticker": "KXEARNINGSMENTIONLULU-27MAR25",
-      "company": "What will Lululemon say during their next earnings call?",
-      "yes_ask": "0.1200"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONMTN-27MAR08-ACQU",
-      "event_ticker": "KXEARNINGSMENTIONMTN-27MAR08",
-      "company": "What will Vail Resorts, Inc. say during their next earnings call?",
-      "yes_ask": "0.7400"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONMTN-27MAR08-CANA",
-      "event_ticker": "KXEARNINGSMENTIONMTN-27MAR08",
-      "company": "What will Vail Resorts, Inc. say during their next earnings call?",
-      "yes_ask": "0.4200"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONMTN-27MAR08-CONV",
-      "event_ticker": "KXEARNINGSMENTIONMTN-27MAR08",
-      "company": "What will Vail Resorts, Inc. say during their next earnings call?",
-      "yes_ask": "0.8200"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONMTN-27MAR08-DINI",
-      "event_ticker": "KXEARNINGSMENTIONMTN-27MAR08",
-      "company": "What will Vail Resorts, Inc. say during their next earnings call?",
-      "yes_ask": "0.7600"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONMTN-27MAR08-EPIC",
-      "event_ticker": "KXEARNINGSMENTIONMTN-27MAR08",
-      "company": "What will Vail Resorts, Inc. say during their next earnings call?",
-      "yes_ask": "0.8400"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONMTN-27MAR08-EPICA",
-      "event_ticker": "KXEARNINGSMENTIONMTN-27MAR08",
-      "company": "What will Vail Resorts, Inc. say during their next earnings call?",
-      "yes_ask": "0.5200"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONMTN-27MAR08-EPICE",
-      "event_ticker": "KXEARNINGSMENTIONMTN-27MAR08",
-      "company": "What will Vail Resorts, Inc. say during their next earnings call?",
-      "yes_ask": "0.5200"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONMTN-27MAR08-MYEP",
-      "event_ticker": "KXEARNINGSMENTIONMTN-27MAR08",
-      "company": "What will Vail Resorts, Inc. say during their next earnings call?",
-      "yes_ask": "0.2600"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONMTN-27MAR08-PARK",
-      "event_ticker": "KXEARNINGSMENTIONMTN-27MAR08",
-      "company": "What will Vail Resorts, Inc. say during their next earnings call?",
-      "yes_ask": "0.7600"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONMTN-27MAR08-PASS",
-      "event_ticker": "KXEARNINGSMENTIONMTN-27MAR08",
-      "company": "What will Vail Resorts, Inc. say during their next earnings call?",
-      "yes_ask": "0.2400"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONMTN-27MAR08-PERS",
-      "event_ticker": "KXEARNINGSMENTIONMTN-27MAR08",
-      "company": "What will Vail Resorts, Inc. say during their next earnings call?",
-      "yes_ask": "0.6900"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONMTN-27MAR08-RENE",
-      "event_ticker": "KXEARNINGSMENTIONMTN-27MAR08",
-      "company": "What will Vail Resorts, Inc. say during their next earnings call?",
-      "yes_ask": "0.7400"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONMTN-27MAR08-RENT",
-      "event_ticker": "KXEARNINGSMENTIONMTN-27MAR08",
-      "company": "What will Vail Resorts, Inc. say during their next earnings call?",
-      "yes_ask": "0.5700"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONMTN-27MAR08-SKIS",
-      "event_ticker": "KXEARNINGSMENTIONMTN-27MAR08",
-      "company": "What will Vail Resorts, Inc. say during their next earnings call?",
-      "yes_ask": "0.7900"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONMTN-27MAR08-SNOW",
-      "event_ticker": "KXEARNINGSMENTIONMTN-27MAR08",
-      "company": "What will Vail Resorts, Inc. say during their next earnings call?",
-      "yes_ask": "0.2900"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONMTN-27MAR08-SNOWM",
-      "event_ticker": "KXEARNINGSMENTIONMTN-27MAR08",
-      "company": "What will Vail Resorts, Inc. say during their next earnings call?",
-      "yes_ask": "0.7400"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONPLTR-27FEB01-AIPC",
-      "event_ticker": "KXEARNINGSMENTIONPLTR-27FEB01",
-      "company": "What will Palantir say during their next earnings call?",
-      "yes_ask": "0.2000"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONPLTR-27FEB01-AIPE",
-      "event_ticker": "KXEARNINGSMENTIONPLTR-27FEB01",
-      "company": "What will Palantir say during their next earnings call?",
-      "yes_ask": "0.3800"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONPLTR-27FEB01-ANTH",
-      "event_ticker": "KXEARNINGSMENTIONPLTR-27FEB01",
-      "company": "What will Palantir say during their next earnings call?",
+      "first_seen": "2026-12-14T08:14:20.021599+00:00",
+      "ticker": "KXEARNINGSMENTIONMU-26DEC17-INFE",
+      "event_ticker": "KXEARNINGSMENTIONMU-26DEC17",
+      "company": "What will Micron Technology, Inc. say during their next post earnings analyst call?",
       "yes_ask": "0.4400"
     },
     {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONPLTR-27FEB01-AUTO",
-      "event_ticker": "KXEARNINGSMENTIONPLTR-27FEB01",
-      "company": "What will Palantir say during their next earnings call?",
-      "yes_ask": "0.2400"
+      "first_seen": "2026-12-14T08:14:20.021599+00:00",
+      "ticker": "KXEARNINGSMENTIONMU-26DEC17-INVE",
+      "event_ticker": "KXEARNINGSMENTIONMU-26DEC17",
+      "company": "What will Micron Technology, Inc. say during their next post earnings analyst call?",
+      "yes_ask": "0.2800"
     },
     {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONPLTR-27FEB01-COMM",
-      "event_ticker": "KXEARNINGSMENTIONPLTR-27FEB01",
-      "company": "What will Palantir say during their next earnings call?",
+      "first_seen": "2026-12-14T08:14:20.021599+00:00",
+      "ticker": "KXEARNINGSMENTIONMU-26DEC17-NEWY",
+      "event_ticker": "KXEARNINGSMENTIONMU-26DEC17",
+      "company": "What will Micron Technology, Inc. say during their next post earnings analyst call?",
+      "yes_ask": "0.4200"
+    },
+    {
+      "first_seen": "2026-12-14T08:14:20.021599+00:00",
+      "ticker": "KXEARNINGSMENTIONMU-26DEC17-NVID",
+      "event_ticker": "KXEARNINGSMENTIONMU-26DEC17",
+      "company": "What will Micron Technology, Inc. say during their next post earnings analyst call?",
+      "yes_ask": "0.7500"
+    },
+    {
+      "first_seen": "2026-12-14T08:14:20.021599+00:00",
+      "ticker": "KXEARNINGSMENTIONMU-26DEC17-PORT",
+      "event_ticker": "KXEARNINGSMENTIONMU-26DEC17",
+      "company": "What will Micron Technology, Inc. say during their next post earnings analyst call?",
+      "yes_ask": "0.7800"
+    },
+    {
+      "first_seen": "2026-12-14T08:14:20.021599+00:00",
+      "ticker": "KXEARNINGSMENTIONMU-26DEC17-RESE",
+      "event_ticker": "KXEARNINGSMENTIONMU-26DEC17",
+      "company": "What will Micron Technology, Inc. say during their next post earnings analyst call?",
+      "yes_ask": "0.3300"
+    },
+    {
+      "first_seen": "2026-12-14T08:14:20.021599+00:00",
+      "ticker": "KXEARNINGSMENTIONMU-26DEC17-SMAR",
+      "event_ticker": "KXEARNINGSMENTIONMU-26DEC17",
+      "company": "What will Micron Technology, Inc. say during their next post earnings analyst call?",
+      "yes_ask": "0.1400"
+    },
+    {
+      "first_seen": "2026-12-14T08:14:20.021599+00:00",
+      "ticker": "KXEARNINGSMENTIONMU-26DEC17-STRA",
+      "event_ticker": "KXEARNINGSMENTIONMU-26DEC17",
+      "company": "What will Micron Technology, Inc. say during their next post earnings analyst call?",
       "yes_ask": "0.2000"
     },
     {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONPLTR-27FEB01-GOVE",
-      "event_ticker": "KXEARNINGSMENTIONPLTR-27FEB01",
-      "company": "What will Palantir say during their next earnings call?",
-      "yes_ask": "0.0900"
+      "first_seen": "2026-12-14T08:14:20.021599+00:00",
+      "ticker": "KXEARNINGSMENTIONMU-26DEC17-TAIW",
+      "event_ticker": "KXEARNINGSMENTIONMU-26DEC17",
+      "company": "What will Micron Technology, Inc. say during their next post earnings analyst call?",
+      "yes_ask": "0.3500"
     },
     {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONPLTR-27FEB01-HEAL",
-      "event_ticker": "KXEARNINGSMENTIONPLTR-27FEB01",
-      "company": "What will Palantir say during their next earnings call?",
-      "yes_ask": "0.1900"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONPLTR-27FEB01-INTE",
-      "event_ticker": "KXEARNINGSMENTIONPLTR-27FEB01",
-      "company": "What will Palantir say during their next earnings call?",
-      "yes_ask": "0.9900"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONPLTR-27FEB01-ISRA",
-      "event_ticker": "KXEARNINGSMENTIONPLTR-27FEB01",
-      "company": "What will Palantir say during their next earnings call?",
-      "yes_ask": "0.2400"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONPLTR-27FEB01-MAVE",
-      "event_ticker": "KXEARNINGSMENTIONPLTR-27FEB01",
-      "company": "What will Palantir say during their next earnings call?",
-      "yes_ask": "0.9900"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONPLTR-27FEB01-NEBI",
-      "event_ticker": "KXEARNINGSMENTIONPLTR-27FEB01",
-      "company": "What will Palantir say during their next earnings call?",
-      "yes_ask": "0.3700"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONPLTR-27FEB01-NVID",
-      "event_ticker": "KXEARNINGSMENTIONPLTR-27FEB01",
-      "company": "What will Palantir say during their next earnings call?",
-      "yes_ask": "0.8000"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONPLTR-27FEB01-REVE",
-      "event_ticker": "KXEARNINGSMENTIONPLTR-27FEB01",
-      "company": "What will Palantir say during their next earnings call?",
-      "yes_ask": "0.8900"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONPLTR-27FEB01-SLOP",
-      "event_ticker": "KXEARNINGSMENTIONPLTR-27FEB01",
-      "company": "What will Palantir say during their next earnings call?",
+      "first_seen": "2026-12-14T08:14:20.021599+00:00",
+      "ticker": "KXEARNINGSMENTIONMU-26DEC17-TARI",
+      "event_ticker": "KXEARNINGSMENTIONMU-26DEC17",
+      "company": "What will Micron Technology, Inc. say during their next post earnings analyst call?",
       "yes_ask": "0.3000"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONPLTR-27FEB01-SOVE",
-      "event_ticker": "KXEARNINGSMENTIONPLTR-27FEB01",
-      "company": "What will Palantir say during their next earnings call?",
-      "yes_ask": "0.9700"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONPLTR-27FEB01-THIN",
-      "event_ticker": "KXEARNINGSMENTIONPLTR-27FEB01",
-      "company": "What will Palantir say during their next earnings call?",
-      "yes_ask": "0.0900"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONPLTR-27FEB01-TITA",
-      "event_ticker": "KXEARNINGSMENTIONPLTR-27FEB01",
-      "company": "What will Palantir say during their next earnings call?",
-      "yes_ask": "0.7700"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONPLTR-27FEB01-USDA",
-      "event_ticker": "KXEARNINGSMENTIONPLTR-27FEB01",
-      "company": "What will Palantir say during their next earnings call?",
-      "yes_ask": "0.1200"
-    },
-    {
-      "first_seen": "2026-12-13T18:22:37.125643+00:00",
-      "ticker": "KXEARNINGSMENTIONPLTR-27FEB01-WARP",
-      "event_ticker": "KXEARNINGSMENTIONPLTR-27FEB01",
-      "company": "What will Palantir say during their next earnings call?",
-      "yes_ask": "0.2800"
     }
   ]
 }

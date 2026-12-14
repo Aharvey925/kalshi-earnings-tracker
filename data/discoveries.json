@@ -216,7 +216,8 @@
     "KXEARNINGSMENTIONCOST-27MAR04": "2026-12-13T18:22:37.125643+00:00",
     "KXEARNINGSMENTIONLULU-27MAR25": "2026-12-13T18:22:37.125643+00:00",
     "KXEARNINGSMENTIONMTN-27MAR08": "2026-12-13T18:22:37.125643+00:00",
-    "KXEARNINGSMENTIONPLTR-27FEB01": "2026-12-13T18:22:37.125643+00:00"
+    "KXEARNINGSMENTIONPLTR-27FEB01": "2026-12-13T18:22:37.125643+00:00",
+    "KXEARNINGSMENTIONMU-26DEC17": "2026-12-14T08:14:20.021599+00:00"
   },
   "seen_markets": {
     "KXEARNINGSMENTIONAAL-27JAN28-AT": "baseline",
@@ -3330,7 +3331,24 @@
     "KXEARNINGSMENTIONPLTR-27FEB01-THIN": "2026-12-13T18:22:37.125643+00:00",
     "KXEARNINGSMENTIONPLTR-27FEB01-TITA": "2026-12-13T18:22:37.125643+00:00",
     "KXEARNINGSMENTIONPLTR-27FEB01-USDA": "2026-12-13T18:22:37.125643+00:00",
-    "KXEARNINGSMENTIONPLTR-27FEB01-WARP": "2026-12-13T18:22:37.125643+00:00"
+    "KXEARNINGSMENTIONPLTR-27FEB01-WARP": "2026-12-13T18:22:37.125643+00:00",
+    "KXEARNINGSMENTIONMU-26DEC17-AGEN": "2026-12-14T08:14:20.021599+00:00",
+    "KXEARNINGSMENTIONMU-26DEC17-BUYB": "2026-12-14T08:14:20.021599+00:00",
+    "KXEARNINGSMENTIONMU-26DEC17-CHIN": "2026-12-14T08:14:20.021599+00:00",
+    "KXEARNINGSMENTIONMU-26DEC17-DATA": "2026-12-14T08:14:20.021599+00:00",
+    "KXEARNINGSMENTIONMU-26DEC17-HBM4": "2026-12-14T08:14:20.021599+00:00",
+    "KXEARNINGSMENTIONMU-26DEC17-HYPE": "2026-12-14T08:14:20.021599+00:00",
+    "KXEARNINGSMENTIONMU-26DEC17-IDAH": "2026-12-14T08:14:20.021599+00:00",
+    "KXEARNINGSMENTIONMU-26DEC17-INFE": "2026-12-14T08:14:20.021599+00:00",
+    "KXEARNINGSMENTIONMU-26DEC17-INVE": "2026-12-14T08:14:20.021599+00:00",
+    "KXEARNINGSMENTIONMU-26DEC17-NEWY": "2026-12-14T08:14:20.021599+00:00",
+    "KXEARNINGSMENTIONMU-26DEC17-NVID": "2026-12-14T08:14:20.021599+00:00",
+    "KXEARNINGSMENTIONMU-26DEC17-PORT": "2026-12-14T08:14:20.021599+00:00",
+    "KXEARNINGSMENTIONMU-26DEC17-RESE": "2026-12-14T08:14:20.021599+00:00",
+    "KXEARNINGSMENTIONMU-26DEC17-SMAR": "2026-12-14T08:14:20.021599+00:00",
+    "KXEARNINGSMENTIONMU-26DEC17-STRA": "2026-12-14T08:14:20.021599+00:00",
+    "KXEARNINGSMENTIONMU-26DEC17-TAIW": "2026-12-14T08:14:20.021599+00:00",
+    "KXEARNINGSMENTIONMU-26DEC17-TARI": "2026-12-14T08:14:20.021599+00:00"
   },
   "new_events": [
     {
@@ -4010,6 +4028,12 @@
       "event_ticker": "KXEARNINGSMENTIONPLTR-27FEB01",
       "company": "What will Palantir say during their next earnings call?",
       "contract_count": 19
+    },
+    {
+      "first_seen": "2026-12-14T08:14:20.021599+00:00",
+      "event_ticker": "KXEARNINGSMENTIONMU-26DEC17",
+      "company": "What will Micron Technology, Inc. say during their next post earnings analyst call?",
+      "contract_count": 17
     }
   ],
   "new_markets": [
@@ -15779,6 +15803,125 @@
       "event_ticker": "KXEARNINGSMENTIONPLTR-27FEB01",
       "company": "What will Palantir say during their next earnings call?",
       "yes_ask": "0.2800"
+    },
+    {
+      "first_seen": "2026-12-14T08:14:20.021599+00:00",
+      "ticker": "KXEARNINGSMENTIONMU-26DEC17-AGEN",
+      "event_ticker": "KXEARNINGSMENTIONMU-26DEC17",
+      "company": "What will Micron Technology, Inc. say during their next post earnings analyst call?",
+      "yes_ask": "0.6800"
+    },
+    {
+      "first_seen": "2026-12-14T08:14:20.021599+00:00",
+      "ticker": "KXEARNINGSMENTIONMU-26DEC17-BUYB",
+      "event_ticker": "KXEARNINGSMENTIONMU-26DEC17",
+      "company": "What will Micron Technology, Inc. say during their next post earnings analyst call?",
+      "yes_ask": "0.6000"
+    },
+    {
+      "first_seen": "2026-12-14T08:14:20.021599+00:00",
+      "ticker": "KXEARNINGSMENTIONMU-26DEC17-CHIN",
+      "event_ticker": "KXEARNINGSMENTIONMU-26DEC17",
+      "company": "What will Micron Technology, Inc. say during their next post earnings analyst call?",
+      "yes_ask": "0.5100"
+    },
+    {
+      "first_seen": "2026-12-14T08:14:20.021599+00:00",
+      "ticker": "KXEARNINGSMENTIONMU-26DEC17-DATA",
+      "event_ticker": "KXEARNINGSMENTIONMU-26DEC17",
+      "company": "What will Micron Technology, Inc. say during their next post earnings analyst call?",
+      "yes_ask": "0.6400"
+    },
+    {
+      "first_seen": "2026-12-14T08:14:20.021599+00:00",
+      "ticker": "KXEARNINGSMENTIONMU-26DEC17-HBM4",
+      "event_ticker": "KXEARNINGSMENTIONMU-26DEC17",
+      "company": "What will Micron Technology, Inc. say during their next post earnings analyst call?",
+      "yes_ask": "0.9600"
+    },
+    {
+      "first_seen": "2026-12-14T08:14:20.021599+00:00",
+      "ticker": "KXEARNINGSMENTIONMU-26DEC17-HYPE",
+      "event_ticker": "KXEARNINGSMENTIONMU-26DEC17",
+      "company": "What will Micron Technology, Inc. say during their next post earnings analyst call?",
+      "yes_ask": "0.4500"
+    },
+    {
+      "first_seen": "2026-12-14T08:14:20.021599+00:00",
+      "ticker": "KXEARNINGSMENTIONMU-26DEC17-IDAH",
+      "event_ticker": "KXEARNINGSMENTIONMU-26DEC17",
+      "company": "What will Micron Technology, Inc. say during their next post earnings analyst call?",
+      "yes_ask": "0.8600"
+    },
+    {
+      "first_seen": "2026-12-14T08:14:20.021599+00:00",
+      "ticker": "KXEARNINGSMENTIONMU-26DEC17-INFE",
+      "event_ticker": "KXEARNINGSMENTIONMU-26DEC17",
+      "company": "What will Micron Technology, Inc. say during their next post earnings analyst call?",
+      "yes_ask": "0.4400"
+    },
+    {
+      "first_seen": "2026-12-14T08:14:20.021599+00:00",
+      "ticker": "KXEARNINGSMENTIONMU-26DEC17-INVE",
+      "event_ticker": "KXEARNINGSMENTIONMU-26DEC17",
+      "company": "What will Micron Technology, Inc. say during their next post earnings analyst call?",
+      "yes_ask": "0.2800"
+    },
+    {
+      "first_seen": "2026-12-14T08:14:20.021599+00:00",
+      "ticker": "KXEARNINGSMENTIONMU-26DEC17-NEWY",
+      "event_ticker": "KXEARNINGSMENTIONMU-26DEC17",
+      "company": "What will Micron Technology, Inc. say during their next post earnings analyst call?",
+      "yes_ask": "0.4200"
+    },
+    {
+      "first_seen": "2026-12-14T08:14:20.021599+00:00",
+      "ticker": "KXEARNINGSMENTIONMU-26DEC17-NVID",
+      "event_ticker": "KXEARNINGSMENTIONMU-26DEC17",
+      "company": "What will Micron Technology, Inc. say during their next post earnings analyst call?",
+      "yes_ask": "0.7500"
+    },
+    {
+      "first_seen": "2026-12-14T08:14:20.021599+00:00",
+      "ticker": "KXEARNINGSMENTIONMU-26DEC17-PORT",
+      "event_ticker": "KXEARNINGSMENTIONMU-26DEC17",
+      "company": "What will Micron Technology, Inc. say during their next post earnings analyst call?",
+      "yes_ask": "0.7800"
+    },
+    {
+      "first_seen": "2026-12-14T08:14:20.021599+00:00",
+      "ticker": "KXEARNINGSMENTIONMU-26DEC17-RESE",
+      "event_ticker": "KXEARNINGSMENTIONMU-26DEC17",
+      "company": "What will Micron Technology, Inc. say during their next post earnings analyst call?",
+      "yes_ask": "0.3300"
+    },
+    {
+      "first_seen": "2026-12-14T08:14:20.021599+00:00",
+      "ticker": "KXEARNINGSMENTIONMU-26DEC17-SMAR",
+      "event_ticker": "KXEARNINGSMENTIONMU-26DEC17",
+      "company": "What will Micron Technology, Inc. say during their next post earnings analyst call?",
+      "yes_ask": "0.1400"
+    },
+    {
+      "first_seen": "2026-12-14T08:14:20.021599+00:00",
+      "ticker": "KXEARNINGSMENTIONMU-26DEC17-STRA",
+      "event_ticker": "KXEARNINGSMENTIONMU-26DEC17",
+      "company": "What will Micron Technology, Inc. say during their next post earnings analyst call?",
+      "yes_ask": "0.2000"
+    },
+    {
+      "first_seen": "2026-12-14T08:14:20.021599+00:00",
+      "ticker": "KXEARNINGSMENTIONMU-26DEC17-TAIW",
+      "event_ticker": "KXEARNINGSMENTIONMU-26DEC17",
+      "company": "What will Micron Technology, Inc. say during their next post earnings analyst call?",
+      "yes_ask": "0.3500"
+    },
+    {
+      "first_seen": "2026-12-14T08:14:20.021599+00:00",
+      "ticker": "KXEARNINGSMENTIONMU-26DEC17-TARI",
+      "event_ticker": "KXEARNINGSMENTIONMU-26DEC17",
+      "company": "What will Micron Technology, Inc. say during their next post earnings analyst call?",
+      "yes_ask": "0.3000"
     }
   ]
 }

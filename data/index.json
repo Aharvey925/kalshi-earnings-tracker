@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-13T18:22:37.125643+00:00",
+  "updated": "2026-12-14T08:14:20.021599+00:00",
   "series_count": 216,
-  "event_count": 161,
-  "market_count": 2353,
+  "event_count": 162,
+  "market_count": 2370,
   "events": [
     {
       "event_ticker": "KXEARNINGSMENTIONAAL-27JAN28",
@@ -621,6 +621,12 @@
       "company": "What will Vail Resorts, Inc. say during their next earnings call?",
       "market_count": 16,
       "file": "data/events/KXEARNINGSMENTIONMTN-27MAR08.json"
+    },
+    {
+      "event_ticker": "KXEARNINGSMENTIONMU-26DEC17",
+      "company": "What will Micron Technology, Inc. say during their next post earnings analyst call?",
+      "market_count": 17,
+      "file": "data/events/KXEARNINGSMENTIONMU-26DEC17.json"
     },
     {
       "event_ticker": "KXEARNINGSMENTIONNEE-27JAN26",
