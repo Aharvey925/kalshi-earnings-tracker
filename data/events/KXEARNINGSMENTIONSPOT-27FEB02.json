@@ -235,9 +235,9 @@
       "no_bid_dollars": "0.0500",
       "no_ask_dollars": "0.1500",
       "yes_bid_size_fp": "100.00",
-      "yes_ask_size_fp": "100.00",
-      "last_price_dollars": "0.3900",
-      "volume_fp": "34.00",
+      "yes_ask_size_fp": "94.76",
+      "last_price_dollars": "0.9500",
+      "volume_fp": "39.24",
       "close_time": "2027-05-03T13:00:00Z",
       "rules_primary": "If Retain / Retention is said by any Spotify Technology S.A. representative (including the operator of the call) during the next Spotify Technology S.A. live earnings call or official broadcast (including the Q+A), then the market resolves to Yes."
     }
