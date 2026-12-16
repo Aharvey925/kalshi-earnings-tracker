@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-16T01:33:01.510521+00:00",
+  "updated": "2026-12-16T12:51:52.124804+00:00",
   "series_count": 216,
-  "event_count": 164,
-  "market_count": 2403,
+  "event_count": 165,
+  "market_count": 2420,
   "events": [
     {
       "event_ticker": "KXEARNINGSMENTIONAAL-27JAN28",
@@ -585,6 +585,12 @@
       "company": "What will Medtronic say during their next earnings call?",
       "market_count": 14,
       "file": "data/events/KXEARNINGSMENTIONMDT-27FEB23.json"
+    },
+    {
+      "event_ticker": "KXEARNINGSMENTIONMELI-27FEB24",
+      "company": "What will MercadoLibre say during their next earnings call?",
+      "market_count": 17,
+      "file": "data/events/KXEARNINGSMENTIONMELI-27FEB24.json"
     },
     {
       "event_ticker": "KXEARNINGSMENTIONMETA-27JAN27",
