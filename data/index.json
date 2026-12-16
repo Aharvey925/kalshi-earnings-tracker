@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-15T05:36:45.399086+00:00",
+  "updated": "2026-12-16T01:33:01.510521+00:00",
   "series_count": 216,
-  "event_count": 162,
-  "market_count": 2370,
+  "event_count": 164,
+  "market_count": 2403,
   "events": [
     {
       "event_ticker": "KXEARNINGSMENTIONAAL-27JAN28",
@@ -249,6 +249,12 @@
       "company": "What will Chipotle Mexican Grill, Inc. say during their next earnings call?",
       "market_count": 16,
       "file": "data/events/KXEARNINGSMENTIONCMG-27FEB02.json"
+    },
+    {
+      "event_ticker": "KXEARNINGSMENTIONCOHR-27FEB03",
+      "company": "What will Coherent Corp. say during their next earnings call?",
+      "market_count": 15,
+      "file": "data/events/KXEARNINGSMENTIONCOHR-27FEB03.json"
     },
     {
       "event_ticker": "KXEARNINGSMENTIONCOP-27FEB04",
@@ -665,12 +671,6 @@
       "file": "data/events/KXEARNINGSMENTIONNYT-27FEB03.json"
     },
     {
-      "event_ticker": "KXEARNINGSMENTIONORCL-26DEC10",
-      "company": "What will Oracle say during their next earnings call?",
-      "market_count": 14,
-      "file": "data/events/KXEARNINGSMENTIONORCL-26DEC10.json"
-    },
-    {
       "event_ticker": "KXEARNINGSMENTIONPANW-27FEB17",
       "company": "What will Palo Alto Networks say during their next earnings call?",
       "market_count": 13,
@@ -735,6 +735,12 @@
       "company": "What will PayPal Holdings, Inc. say during their next earnings call?",
       "market_count": 14,
       "file": "data/events/KXEARNINGSMENTIONPYPL-27FEB02.json"
+    },
+    {
+      "event_ticker": "KXEARNINGSMENTIONQCOM-27FEB03",
+      "company": "What will QUALCOMM Incorporated say during their next earnings call?",
+      "market_count": 15,
+      "file": "data/events/KXEARNINGSMENTIONQCOM-27FEB03.json"
     },
     {
       "event_ticker": "KXEARNINGSMENTIONRKLB-27FEB25",
@@ -957,6 +963,12 @@
       "company": "What will Clear Secure Inc. say during their next earnings call?",
       "market_count": 12,
       "file": "data/events/KXEARNINGSMENTIONYOU-27FEB24.json"
+    },
+    {
+      "event_ticker": "KXEARNINGSMENTIONYUM-27FEB03",
+      "company": "What will Yum! Brands, Inc. say during their next earnings call?",
+      "market_count": 17,
+      "file": "data/events/KXEARNINGSMENTIONYUM-27FEB03.json"
     },
     {
       "event_ticker": "KXEARNINGSMENTIONZETA-27FEB23",
