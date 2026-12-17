@@ -202,8 +202,8 @@
       "no_ask_dollars": "0.4300",
       "yes_bid_size_fp": "100.00",
       "yes_ask_size_fp": "100.00",
-      "last_price_dollars": "0.6500",
-      "volume_fp": "201.33",
+      "last_price_dollars": "0.6700",
+      "volume_fp": "205.33",
       "close_time": "2027-04-29T13:30:00Z",
       "rules_primary": "If SpaceX is said by any Verizon Communications Inc. representative (including the operator of the call) during the next Verizon Communications Inc. live earnings call or official broadcast (including the Q+A), then the market resolves to Yes."
     },
@@ -219,8 +219,8 @@
       "no_ask_dollars": "0.2200",
       "yes_bid_size_fp": "100.00",
       "yes_ask_size_fp": "100.00",
-      "last_price_dollars": "0.7800",
-      "volume_fp": "27.67",
+      "last_price_dollars": "0.8800",
+      "volume_fp": "30.67",
       "close_time": "2027-04-29T13:30:00Z",
       "rules_primary": "If Spectrum is said by any Verizon Communications Inc. representative (including the operator of the call) during the next Verizon Communications Inc. live earnings call or official broadcast (including the Q+A), then the market resolves to Yes."
     },
