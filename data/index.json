@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-17T08:48:59.531611+00:00",
+  "updated": "2026-12-17T15:45:24.870128+00:00",
   "series_count": 216,
-  "event_count": 165,
-  "market_count": 2420,
+  "event_count": 162,
+  "market_count": 2375,
   "events": [
     {
       "event_ticker": "KXEARNINGSMENTIONAAL-27JAN28",
@@ -33,12 +33,6 @@
       "company": "What will Albertsons say during their next earnings call?",
       "market_count": 14,
       "file": "data/events/KXEARNINGSMENTIONACI-27JAN13.json"
-    },
-    {
-      "event_ticker": "KXEARNINGSMENTIONACN-26DEC17",
-      "company": "What will Accenture say during their next earnings call?",
-      "market_count": 14,
-      "file": "data/events/KXEARNINGSMENTIONACN-26DEC17.json"
     },
     {
       "event_ticker": "KXEARNINGSMENTIONADBE-27MAR11",
@@ -395,12 +389,6 @@
       "file": "data/events/KXEARNINGSMENTIONGILD-27FEB09.json"
     },
     {
-      "event_ticker": "KXEARNINGSMENTIONGIS-26DEC16",
-      "company": "What will General Mills say during their next earnings call?",
-      "market_count": 16,
-      "file": "data/events/KXEARNINGSMENTIONGIS-26DEC16.json"
-    },
-    {
       "event_ticker": "KXEARNINGSMENTIONGM-27JAN27",
       "company": "What will General Motors Company say during their next earnings call?",
       "market_count": 13,
@@ -495,12 +483,6 @@
       "company": "What will Klarna Group plc say during their next earnings call?",
       "market_count": 17,
       "file": "data/events/KXEARNINGSMENTIONKLAR-27FEB19.json"
-    },
-    {
-      "event_ticker": "KXEARNINGSMENTIONKMX-26DEC17",
-      "company": "What will CarMax say during their next earnings call?",
-      "market_count": 15,
-      "file": "data/events/KXEARNINGSMENTIONKMX-26DEC17.json"
     },
     {
       "event_ticker": "KXEARNINGSMENTIONKO-27FEB09",
