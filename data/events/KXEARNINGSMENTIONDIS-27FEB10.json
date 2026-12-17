@@ -133,9 +133,9 @@
       "no_bid_dollars": "0.3700",
       "no_ask_dollars": "0.4500",
       "yes_bid_size_fp": "200.00",
-      "yes_ask_size_fp": "27.00",
-      "last_price_dollars": "0.6200",
-      "volume_fp": "369.81",
+      "yes_ask_size_fp": "19.27",
+      "last_price_dollars": "0.6300",
+      "volume_fp": "377.54",
       "close_time": "2027-05-11T15:00:00Z",
       "rules_primary": "If Doomsday (3+ times) is said by any The Walt Disney Company representative (including the operator of the call) during the next The Walt Disney Company live earnings call or official broadcast (including the Q+A), then the market resolves to Yes."
     },
