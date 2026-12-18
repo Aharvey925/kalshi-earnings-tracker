@@ -1,8 +1,8 @@
 {
-  "updated": "2026-12-17T23:51:02.091244+00:00",
+  "updated": "2026-12-18T05:07:02.500595+00:00",
   "series_count": 216,
-  "event_count": 162,
-  "market_count": 2375,
+  "event_count": 159,
+  "market_count": 2330,
   "events": [
     {
       "event_ticker": "KXEARNINGSMENTIONAAL-27JAN28",
@@ -153,12 +153,6 @@
       "company": "What will Bank of America Corporation say during their next earnings call?",
       "market_count": 14,
       "file": "data/events/KXEARNINGSMENTIONBAC-27JAN15.json"
-    },
-    {
-      "event_ticker": "KXEARNINGSMENTIONBB-26DEC17",
-      "company": "What will BlackBerry say during their next earnings call?",
-      "market_count": 14,
-      "file": "data/events/KXEARNINGSMENTIONBB-26DEC17.json"
     },
     {
       "event_ticker": "KXEARNINGSMENTIONBJ-27MAR04",
@@ -617,12 +611,6 @@
       "file": "data/events/KXEARNINGSMENTIONMTN-27MAR08.json"
     },
     {
-      "event_ticker": "KXEARNINGSMENTIONMU-26DEC17",
-      "company": "What will Micron Technology, Inc. say during their next post earnings analyst call?",
-      "market_count": 17,
-      "file": "data/events/KXEARNINGSMENTIONMU-26DEC17.json"
-    },
-    {
       "event_ticker": "KXEARNINGSMENTIONNEE-27JAN26",
       "company": "What will NextEra Energy say during their next earnings call?",
       "market_count": 12,
@@ -639,12 +627,6 @@
       "company": "What will Netflix, Inc. say during their next earnings call?",
       "market_count": 16,
       "file": "data/events/KXEARNINGSMENTIONNFLX-27JAN19.json"
-    },
-    {
-      "event_ticker": "KXEARNINGSMENTIONNKE-26DEC17",
-      "company": "What will NIKE, Inc. say during their next earnings call?",
-      "market_count": 14,
-      "file": "data/events/KXEARNINGSMENTIONNKE-26DEC17.json"
     },
     {
       "event_ticker": "KXEARNINGSMENTIONNVDA-27FEB24",
