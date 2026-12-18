@@ -150,9 +150,9 @@
       "no_bid_dollars": "0.4000",
       "no_ask_dollars": "0.4900",
       "yes_bid_size_fp": "100.00",
-      "yes_ask_size_fp": "100.00",
-      "last_price_dollars": "0.5600",
-      "volume_fp": "94.68",
+      "yes_ask_size_fp": "96.76",
+      "last_price_dollars": "0.6000",
+      "volume_fp": "97.92",
       "close_time": "2027-04-20T17:00:00Z",
       "rules_primary": "If SEGRO (3+ times) is said by any Prologis representative (including the operator of the call) during the next Prologis live earnings call or official broadcast (including the Q+A), then the market resolves to Yes."
     },
