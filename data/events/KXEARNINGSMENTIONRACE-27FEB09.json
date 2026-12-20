@@ -251,7 +251,7 @@
       "yes_ask_dollars": "0.3600",
       "no_bid_dollars": "0.6400",
       "no_ask_dollars": "0.7200",
-      "yes_bid_size_fp": "15.00",
+      "yes_bid_size_fp": "1.00",
       "yes_ask_size_fp": "184.72",
       "last_price_dollars": "0.2700",
       "volume_fp": "30.56",
