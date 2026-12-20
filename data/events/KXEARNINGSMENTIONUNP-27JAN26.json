@@ -14,7 +14,7 @@
       "no_bid_dollars": "0.3800",
       "no_ask_dollars": "0.4700",
       "yes_bid_size_fp": "100.00",
-      "yes_ask_size_fp": "96.86",
+      "yes_ask_size_fp": "100.00",
       "last_price_dollars": "0.6200",
       "volume_fp": "35.28",
       "close_time": "2027-04-26T13:45:00Z",
@@ -31,7 +31,7 @@
       "no_bid_dollars": "0.3300",
       "no_ask_dollars": "0.4100",
       "yes_bid_size_fp": "100.00",
-      "yes_ask_size_fp": "25.00",
+      "yes_ask_size_fp": "28.00",
       "last_price_dollars": "0.6700",
       "volume_fp": "224.67",
       "close_time": "2027-04-26T13:45:00Z",
@@ -253,8 +253,8 @@
       "no_ask_dollars": "0.6200",
       "yes_bid_size_fp": "100.00",
       "yes_ask_size_fp": "100.00",
-      "last_price_dollars": "0.4500",
-      "volume_fp": "21.39",
+      "last_price_dollars": "0.4700",
+      "volume_fp": "25.49",
       "close_time": "2027-04-26T13:45:00Z",
       "rules_primary": "If Transcontinental is said by any Union Pacific representative (including the operator of the call) during the next Union Pacific live earnings call or official broadcast (including the Q+A), then the market resolves to Yes."
     }
