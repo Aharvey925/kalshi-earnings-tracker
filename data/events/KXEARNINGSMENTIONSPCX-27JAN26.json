@@ -286,9 +286,9 @@
       "no_bid_dollars": "0.0100",
       "no_ask_dollars": "0.0700",
       "yes_bid_size_fp": "34.00",
-      "yes_ask_size_fp": "214.96",
+      "yes_ask_size_fp": "213.97",
       "last_price_dollars": "0.9900",
-      "volume_fp": "186.11",
+      "volume_fp": "187.10",
       "close_time": "2027-04-26T21:30:00Z",
       "rules_primary": "If Starlink is said by any SpaceX representative (including the operator of the call) during the next SpaceX live earnings call or official broadcast (including the Q+A), then the market resolves to Yes."
     },
