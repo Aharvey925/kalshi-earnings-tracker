@@ -252,9 +252,9 @@
       "no_bid_dollars": "0.5300",
       "no_ask_dollars": "0.6200",
       "yes_bid_size_fp": "200.00",
-      "yes_ask_size_fp": "193.85",
+      "yes_ask_size_fp": "191.80",
       "last_price_dollars": "0.4700",
-      "volume_fp": "6.15",
+      "volume_fp": "8.20",
       "close_time": "2027-05-10T22:00:00Z",
       "rules_primary": "If Recall / Recalled is said by any Ford Motor Company representative (including the operator of the call) during the next Ford Motor Company live earnings call, official broadcast (including the Q+A), or in prerecorded remarks posted separately as part of that call\u2019s official presentation, then the market resolves to Yes."
     },
