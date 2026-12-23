@@ -99,9 +99,9 @@
       "no_bid_dollars": "0.4000",
       "no_ask_dollars": "0.4100",
       "yes_bid_size_fp": "2.00",
-      "yes_ask_size_fp": "591.17",
+      "yes_ask_size_fp": "525.17",
       "last_price_dollars": "0.6000",
-      "volume_fp": "6684.87",
+      "volume_fp": "6750.87",
       "close_time": "2027-05-10T15:00:00Z",
       "rules_primary": "If Expansion is said by any Lyft, Inc. representative (including the operator of the call) during the next Lyft, Inc. live earnings call, official broadcast (including the Q+A), or in prerecorded remarks posted separately as part of that call\u2019s official presentation, then the market resolves to Yes."
     },
