@@ -82,9 +82,9 @@
       "no_bid_dollars": "0.4300",
       "no_ask_dollars": "0.4500",
       "yes_bid_size_fp": "28.00",
-      "yes_ask_size_fp": "123.00",
+      "yes_ask_size_fp": "64.03",
       "last_price_dollars": "0.5700",
-      "volume_fp": "1056.07",
+      "volume_fp": "1064.07",
       "close_time": "2027-04-21T12:30:00Z",
       "rules_primary": "If Hybrid Electric is said by any GE Aerospace representative (including the operator of the call) during the next GE Aerospace live earnings call or official broadcast (including the Q+A), then the market resolves to Yes."
     },
