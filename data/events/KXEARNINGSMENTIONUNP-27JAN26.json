@@ -48,9 +48,9 @@
       "no_bid_dollars": "0.4800",
       "no_ask_dollars": "0.5700",
       "yes_bid_size_fp": "100.00",
-      "yes_ask_size_fp": "100.00",
-      "last_price_dollars": "0.5100",
-      "volume_fp": "13.25",
+      "yes_ask_size_fp": "96.28",
+      "last_price_dollars": "0.5200",
+      "volume_fp": "16.97",
       "close_time": "2027-04-26T13:45:00Z",
       "rules_primary": "If Data Center is said by any Union Pacific representative (including the operator of the call) during the next Union Pacific live earnings call or official broadcast (including the Q+A), then the market resolves to Yes."
     },

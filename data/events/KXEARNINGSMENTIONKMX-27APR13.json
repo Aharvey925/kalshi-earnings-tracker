@@ -13,10 +13,10 @@
       "yes_ask_dollars": "0.1800",
       "no_bid_dollars": "0.8200",
       "no_ask_dollars": "0.9100",
-      "yes_bid_size_fp": "200.00",
+      "yes_bid_size_fp": "197.45",
       "yes_ask_size_fp": "200.00",
-      "last_price_dollars": "0.1800",
-      "volume_fp": "2.55",
+      "last_price_dollars": "0.0900",
+      "volume_fp": "5.10",
       "close_time": "2027-07-12T12:00:00Z",
       "rules_primary": "If Acquisition Marketing is said by any CarMax representative (including the operator of the call) during the next CarMax live earnings call, official broadcast (including the Q+A), or in prerecorded remarks posted separately as part of that call\u2019s official presentation, then the market resolves to Yes."
     },
