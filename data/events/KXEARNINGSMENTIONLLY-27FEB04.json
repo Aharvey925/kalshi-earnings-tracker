@@ -167,9 +167,9 @@
       "no_bid_dollars": "0.4000",
       "no_ask_dollars": "0.4600",
       "yes_bid_size_fp": "22.00",
-      "yes_ask_size_fp": "200.00",
+      "yes_ask_size_fp": "196.70",
       "last_price_dollars": "0.6000",
-      "volume_fp": "8.30",
+      "volume_fp": "11.60",
       "close_time": "2027-05-05T15:00:00Z",
       "rules_primary": "If LillyDirect / Lilly Direct is said by any Eli Lilly and Company representative (including the operator of the call) during the next Eli Lilly and Company live earnings call, official broadcast (including the Q+A), or in prerecorded remarks posted separately as part of that call\u2019s official presentation, then the market resolves to Yes."
     },

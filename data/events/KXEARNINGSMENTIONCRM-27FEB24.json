@@ -268,10 +268,10 @@
       "yes_ask_dollars": "0.9600",
       "no_bid_dollars": "0.0400",
       "no_ask_dollars": "0.0900",
-      "yes_bid_size_fp": "200.00",
+      "yes_bid_size_fp": "192.00",
       "yes_ask_size_fp": "1.00",
       "last_price_dollars": "0.9100",
-      "volume_fp": "116.00",
+      "volume_fp": "124.00",
       "close_time": "2027-05-25T17:00:00Z",
       "rules_primary": "If Slackbot is said by any Salesforce, Inc. representative (including the operator of the call) during the next Salesforce, Inc. live earnings call or official broadcast (including the Q+A), then the market resolves to Yes."
     },
