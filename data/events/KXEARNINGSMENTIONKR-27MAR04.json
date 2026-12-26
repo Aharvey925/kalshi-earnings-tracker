@@ -184,7 +184,7 @@
       "no_bid_dollars": "0.2600",
       "no_ask_dollars": "0.3400",
       "yes_bid_size_fp": "200.00",
-      "yes_ask_size_fp": "2.00",
+      "yes_ask_size_fp": "5.00",
       "last_price_dollars": "0.6800",
       "volume_fp": "57.00",
       "close_time": "2027-06-02T17:00:00Z",
